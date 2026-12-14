@@ -16,10 +16,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.15;text-wrap
 a{color:var(--acc)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
 main{max-width:780px;margin:0 auto;padding:0 20px 64px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<style>
+</style><style>
 .hero{background:var(--band);color:#fff;padding:56px 20px 44px}
 .hero .in{max-width:780px;margin:0 auto;display:grid;gap:18px}
 .hero h1{margin:0;font-size:clamp(38px,7vw,60px);letter-spacing:-.02em;line-height:1.02}
@@ -34,24 +31,7 @@ nav .scroll{display:flex;gap:6px;max-width:780px;margin:0 auto;padding:10px 20px
 nav a{flex:none;text-decoration:none;padding:9px 14px;border-radius:999px;background:var(--soft);font-size:14.5px;font-weight:500;color:var(--ink);min-height:40px;display:inline-flex;align-items:center}
 nav a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media(min-width:900px){nav{position:sticky;top:0}}
-</style>
-<header class="hero"><div class="in">
-<h1>Know before you vote</h1>
-<p>A nonpartisan guide to Johnstown's proposed ban on large data centers and the EdgeConneX proposal. It explains what each outcome means, what each side argues and what is still unknown, with sources. It does not recommend a vote.</p>
-<div class="vote">
-<div><strong>Election day: Tuesday, Jan. 5, 2027</strong>6:30 a.m. to 7:30 p.m. at the Johnstown City Office, 599 S. Main St.</div>
-<div><strong>Vote early in person</strong>Licking County Board of Elections, 20 S. Second St., Newark. 8 a.m. to 4:30 p.m., Dec. 14–18, 21–24 and 28–31.</div>
-</div>
-<div class="dl">
-<a href="downloads/johnstown-voter-flyer.pdf" download>Download the flyer (PDF, 2 pages)</a>
-<a href="downloads/johnstown-voter-guide.pdf" download>Download the full guide (PDF, 33 pages)</a>
-</div>
-<small>Voting details from the <a href="https://johnstownohio.org/special-election" style="color:#fff">City of Johnstown</a>. For absentee ballots and registration, see the <a href="https://www.boe.ohio.gov/licking/" style="color:#fff">Licking County Board of Elections</a>. Prepared by Scott Dybiec, a Johnstown resident. Information as of Dec. 12, 2026.</small>
-</div></header>
-<nav aria-label="Sections"><div class="scroll">
-<a href="#basics">The basics</a><a href="#arguments">Arguments and money</a><a href="#power-and-taxes">Power plants and taxes</a><a href="#bigger-picture">Bigger picture</a><a href="#take-action">What you can do</a><a href="#print">Print and share</a><a href="#links">Source links</a>
-</div></nav>
-<style>
+</style><style>
 main h2{font-size:28px;margin:40px 0 12px}
 main h2.part{font-size:clamp(30px,5vw,40px);margin:56px 0 8px;padding-top:28px;border-top:3px solid var(--ink)}
 main h3{font-size:21px;color:var(--acc);margin:28px 0 8px}
@@ -75,517 +55,111 @@ main blockquote.law{margin:8px 0 18px;padding:14px 18px;background:var(--soft);b
 main blockquote.law p{margin:0 0 10px}
 main h4.q{border-left:4px solid var(--acc);padding:2px 0 2px 12px;margin:26px 0 8px}
 .src{font-size:13.5px;color:var(--mute)}.note{background:var(--soft);border-radius:8px;padding:12px 16px;font-size:15px}
-</style>
+</style><style>
+.bar{background:var(--band);color:#fff}
+.bar .in{max-width:780px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.bar a.home{color:#fff;text-decoration:none;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:18px}
+.bar .when{font-size:14px;color:#dbe6f3}
+.bar .when a{color:#fff}
+nav a[aria-current=page]{background:var(--acc);color:light-dark(#fff,#0f1420)}
+.updated{font-size:13.5px;color:var(--mute);margin:18px 0 0}
+details.q{border:1px solid var(--line);border-left:4px solid var(--pc,var(--acc));border-radius:8px;margin:12px 0;background:var(--bg)}
+details.q>summary{cursor:pointer;list-style:none;padding:14px 44px 14px 16px;font-weight:600;font-size:17px;line-height:1.4;position:relative;min-height:44px}
+details.q>summary::-webkit-details-marker{display:none}
+details.q>summary::after{content:'+';position:absolute;right:16px;top:12px;font-size:22px;font-weight:400;color:var(--mute)}
+details.q[open]>summary::after{content:'\2212'}
+details.q>summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
+details.q .ans{padding:0 16px 12px}
+details.q .ans>:first-child{margin-top:0}
+.copy{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;margin:4px 0 6px;border:1px solid var(--line);border-radius:999px;background:var(--soft);color:var(--ink);font:500 13.5px Inter,system-ui,sans-serif;cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.toggle-all{margin:8px 0 0}
+.pn-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:48px 0 0}
+.pn-nav a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pn-nav a small{display:block;color:var(--mute);font-size:13px}
+.pn-nav a strong{font-size:16px}
+.pn-nav .next{text-align:right;grid-column:2}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0 8px}
+.cards a{display:block;padding:16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);background:var(--bg);min-height:44px}
+.cards a:hover{border-color:var(--acc)}
+.cards a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.cards a strong{display:block;font-size:16.5px;line-height:1.35}
+.cards a span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+.tiles a{border-top:5px solid var(--tc)}
+.home h2{font-size:26px;margin:40px 0 6px}
+article.claim{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+article.claim:target{outline:3px solid #e0b100;outline-offset:2px}
+article.claim .said{font-weight:600;font-size:17px;margin:0 0 8px}
+.rating{display:inline-block;margin:0 0 8px;padding:3px 10px;border-radius:999px;font-size:13.5px;font-weight:600}
+.rating.bad{background:light-dark(#fde2e1,#4a2220);color:light-dark(#8a1c17,#ffc9c5)}
+.rating.mid{background:light-dark(#fdf0cf,#463a15);color:light-dark(#7a5300,#ffe29a)}
+.rating.ok{background:light-dark(#dcefdc,#1f3a22);color:light-dark(#1f5f2a,#bfe8c3)}
+@media(min-width:900px){nav .scroll{flex-wrap:wrap;white-space:normal}}
+.rowlink{display:inline-block;margin-top:6px;font-size:13px}
+@media print{nav,.bar,.copy,.toggle-all,.pn-nav{display:none}details.q{border:0}details.q .ans{display:block}}
+</style></head>
+<body>
+<header class="hero"><div class="in">
+<h1>Know before you vote</h1>
+<p>A nonpartisan guide to Johnstown's proposed ban on large data centers and the EdgeConneX proposal. It explains what each outcome means, what each side argues and what is still unknown, with sources. It does not recommend a vote.</p>
+<div class="vote">
+<div><strong>Election day: Tuesday, Jan. 5, 2027</strong>6:30 a.m. to 7:30 p.m. at the Johnstown City Office, 599 S. Main St.</div>
+<div><strong>Vote early in person</strong>Licking County Board of Elections, 20 S. Second St., Newark. 8 a.m. to 4:30 p.m., Dec. 14–18, 21–24 and 28–31.</div>
+</div>
+<div class="dl">
+<a href="downloads/johnstown-voter-flyer.pdf" download>Download the flyer (PDF, 2 pages)</a>
+<a href="downloads/johnstown-voter-guide.pdf" download>Download the full guide (PDF, 33 pages)</a>
+</div>
+<small>Voting details from the <a href="https://johnstownohio.org/special-election" style="color:#fff">City of Johnstown</a>. For absentee ballots and registration, see the <a href="https://www.boe.ohio.gov/licking/" style="color:#fff">Licking County Board of Elections</a>. Prepared by Scott Dybiec, a Johnstown resident. Information as of Dec. 13, 2026.</small>
+</div></header>
+<nav aria-label="Pages"><div class="scroll"><a href="index.html" aria-current="page">Home</a><a href="basics.html">The basics</a><a href="arguments.html">Arguments and money</a><a href="power-and-taxes.html">Power plants and taxes</a><a href="bigger-picture.html">Bigger picture</a><a href="take-action.html">What you can do</a><a href="claims.html">Claims checked</a><a href="sources.html">Sources</a></div></nav>
 <main>
-<section id="basics">
-<div class="opener" style="background:#1f4e79"><div class="pn">Part 1</div><div class="pt">The basics</div><p class="pb">What the vote does, what happens after it, and what EdgeConneX has offered.</p><div class="inpart">In this part</div><ol class="ptoc"><li><span>1.1</span>At a glance</li><li><span>1.2</span>The amendment's full text</li><li><span>1.3</span>What happens under each outcome</li><li><span>1.4</span>The EdgeConneX proposal</li></ol></div>
-
-<h2 class="sec" id="s1-1"><span class="num" style="background:#1f4e79">1.1</span><span>At a glance</span></h2>
-<p>Johnstown voters are deciding a citizen-initiated amendment to the city charter that would prohibit building data centers above 25 megawatts (MW) inside city limits. This guide lays out what is documented, what each side argues, and what is still unknown. It does not recommend a vote.</p>
+<div class="home"><h2>The vote in brief</h2>
 <ul>
-<li><strong>What the amendment does:</strong> bans construction of data centers using more than 25 MW of power a month, combined across energy sources.</li>
-<li><strong>Why it matters now:</strong> EdgeConneX has proposed a data center on about 300 acres on the city's southwest side and offered $51 million in one-time payments, but only if the ban does not pass.</li>
-<li><strong>What it does not do:</strong> it does not stop the Cologix campus already under construction, and it does not affect data centers or power plants outside city limits.</li>
-<li><strong>How it got on the ballot:</strong> organizers submitted 180 signatures; the Licking County Board of Elections verified 133, above the 123 required.</li>
-<li><strong>When to vote:</strong> Election day is Tuesday, Jan. 5, 2027, 6:30 a.m. to 7:30 p.m., at the Johnstown City Office, 599 S. Main St. Early in-person voting is at the Licking County Board of Elections, 20 S. Second St., Newark, 8 a.m. to 4:30 p.m. on Dec. 14–18, 21–24 and 28–31. For absentee ballots and your sample ballot, contact the Board of Elections or see VoteOhio.gov.</li>
+<li><strong>A yes vote</strong> adds Section 10.07 to the city charter, banning construction of data centers with a combined demand of more than 25 megawatts inside city limits.</li>
+<li><strong>A no vote</strong> leaves the charter as it is. EdgeConneX says it would then file its proposal for a campus of about 300 acres, and its $51 million offer would be negotiated with the city.</li>
+<li><strong>Either way,</strong> the Cologix data center already under construction continues, and data centers outside city limits are not affected.</li>
 </ul>
-<p class="src">Sources: ABC6; The Reporting Project; Newark Advocate.</p>
-
-<h2 class="sec" id="s1-2"><span class="num" style="background:#1f4e79">1.2</span><span>The amendment's full text</span></h2>
-<p>This is the complete text from the petition that put the question on the ballot (Ohio Form No. 6-B, Petition for Submission of Proposed Amendment to Charter).</p>
-<blockquote class="law">
-<p><strong>Article X, Section 10.07. Prohibition of a Data Center</strong></p>
-<p>(A) The construction of a data center is hereby prohibited.</p>
-<p>(B) As used in this Section, &ldquo;construction&rdquo; shall mean the erection of one or more buildings, infrastructure, facilities, and related activities, which include preparations and modifications for same, for a common purpose.</p>
-<p>(C) As used in this Section, &ldquo;data center&rdquo; shall mean one or more buildings or physical facilities or infrastructure, located on a single real property parcel or on contiguous, adjacent, or otherwise aggregated real property parcels that:<br>(1) Are used primarily or exclusively for digital information services such as the management, storage, processing, and dissemination of electronic data and information through the use of computer systems, servers, networking equipment, and related components, including equipment cooling systems; and<br>(2) Has an aggregate monthly demand or peak load of greater than twenty-five (25) megawatts, however derived from any energy source, or a combination thereof.</p>
-<p>(D) This Section is self-executing.</p>
-</blockquote>
-<h4>What the definitions mean in practice</h4>
-<ul>
-<li><strong>Buildings on the same land count together.</strong> Several buildings on one parcel, or on parcels that touch or are &ldquo;otherwise aggregated,&rdquo; are one data center under (C).</li>
-<li><strong>The limit is a combined total.</strong> Four 25 MW buildings on one campus add up to 100 MW and would be covered. Power from the grid, on-site generation or both counts toward the limit.</li>
-<li><strong>Phasing does not get around it.</strong> Under (B), buildings put up over time &ldquo;for a common purpose&rdquo; are one construction.</li>
-<li><strong>Small facilities are allowed.</strong> A data center at or under 25 MW in total is not covered.</li>
-<li><strong>It takes effect on its own.</strong> &ldquo;Self-executing&rdquo; means it applies if passed, without council having to pass anything to carry it out.</li>
-<li><strong>Untested terms.</strong> &ldquo;Otherwise aggregated&rdquo; and &ldquo;common purpose&rdquo; are not defined further, and no court has interpreted this wording yet. Separate, unrelated projects on parcels that don&rsquo;t touch are the gray area.</li>
-</ul>
-
-<h2 class="sec" id="s1-3"><span class="num" style="background:#1f4e79">1.3</span><span>What happens under each outcome</span></h2>
-<p>The vote decides whether large data centers can be built inside Johnstown and whether the city negotiates the EdgeConneX agreement. It does not decide whether data centers or gas plants are built nearby.</p>
-<div class="scroll"><table>
-<thead><tr><th style="width: 26%"></th><th>If the amendment passes</th><th>If the amendment fails</th></tr></thead>
-<tbody>
-<tr><td><strong>Data centers over 25 MW in the city</strong></td><td>Prohibited by the charter; changing that takes another charter vote</td><td>Allowed, subject to city zoning and approvals case by case</td></tr>
-<tr><td><strong>EdgeConneX $51M</strong></td><td>Company no longer obligated</td><td>City negotiates the full agreement from the Dec. 1 draft term sheet; payment timing is not yet set, and the company can still withdraw</td></tr>
-<tr><td><strong>EdgeConneX project</strong></td><td>City manager says the company would build in the township instead; the company has not publicly confirmed a township plan</td><td>Company says it will then file its formal proposal</td></tr>
-<tr><td><strong>Cologix campus</strong></td><td>Continues</td><td>Continues</td></tr>
-<tr><td><strong>Data centers and gas plants outside city limits</strong></td><td>Unaffected</td><td>Unaffected</td></tr>
-<tr><td><strong>Future data center proposals in the city</strong></td><td>Blocked above 25 MW</td><td>Each decided by council</td></tr>
-</tbody>
-</table></div>
-<p>Power plants of 50 MW or more are approved by the state's Ohio Power Siting Board, not by cities. A city can intervene in those cases but cannot approve or deny them.</p>
-<img loading="lazy" src="img/1-what-happens-after-the-vote.png" alt="Flowchart: what happens after the vote, and who decides each step">
-<img loading="lazy" src="img/2-who-decides-what.png" alt="Chart: who decides what among the City of Johnstown, Monroe Township and the State of Ohio">
-
-<h2 class="sec" id="s1-4"><span class="num" style="background:#1f4e79">1.4</span><span>The EdgeConneX proposal</span></h2>
-<p>EdgeConneX, a data center developer based in Herndon, Virginia, has proposed a campus on about 300 acres south of Rt. 62, north of Green Chapel Road and west of Clover Valley Road. About 99 acres are already in the city; the company wants roughly 200 acres annexed from Monroe Township. No formal application has been filed; the company says it will not apply for permits until after the election.</p>
-<img loading="lazy" src="img/5-site-schematic.png" alt="Schematic map of the proposed site relative to nearby roads, the Johnstown Gateway district and New Albany">
-<div class="scroll"><table>
-<thead><tr><th>Topic</th><th>What the company or city has said</th><th>Binding yet?</th></tr></thead>
-<tbody>
-<tr><td>Power</td><td>Connect to the regional grid; no on-site ("behind-the-meter") power plant</td><td>No: company statement; final agreement not negotiated</td></tr>
-<tr><td>Cooling and water</td><td>Closed-loop, non-evaporative cooling; little water beyond restrooms and cleaning</td><td>Term sheet only</td></tr>
-<tr><td>Property taxes</td><td>No tax abatement requested; full property taxes</td><td>Company statement</td></tr>
-<tr><td>Size</td><td>Not disclosed (megawatts not stated)</td><td>Open question</td></tr>
-</tbody>
-</table></div>
-
-<h3>The $51 million in one-time payments</h3>
-<div class="scroll"><table>
-<thead><tr><th>Purpose</th><th style="text-align: right">Amount</th></tr></thead>
-<tbody>
-<tr><td>Wastewater treatment expansion</td><td class="n">$15M</td></tr>
-<tr><td>Safety services, City Hall, parking</td><td class="n">$12M</td></tr>
-<tr><td>Road repair and improvements</td><td class="n">$10M</td></tr>
-<tr><td>Johnstown-Monroe School District</td><td class="n">$6M</td></tr>
-<tr><td>Monroe Township fire equipment</td><td class="n">$2.5M</td></tr>
-<tr><td>Johnstown Historical Society</td><td class="n">$2.5M</td></tr>
-<tr><td>Police and street department equipment</td><td class="n">$2M</td></tr>
-<tr><td>Community Improvement Corporation facade and home grants</td><td class="n">$1M</td></tr>
-<tr><td><strong>Total</strong></td><td class="n"><strong>$51M</strong></td></tr>
-</tbody>
-</table></div>
-<p>For scale: the city collected about $3.2 million a year in income tax as of 2023, the most recent figure found.</p>
-
-<h3>Status of the agreement</h3>
-<p>No binding payment schedule has been published. On Dec. 1, council passed a resolution authorizing the city manager to "enter into a community benefit term sheet with EdgeConneX." Reporting describes it as a preliminary, draft term sheet, with the full agreement to be negotiated after the election.</p>
-<ul>
-<li><strong>Payment timing:</strong> no schedule, timing or triggers for the $51M have been published. Nothing public prevents payments from being spread over years or tied to milestones such as permits or occupancy.</li>
-<li><strong>Walking away:</strong> either party can end the agreement if the other breaches it, and the company can also end it if it decides not to proceed.</li>
-<li><strong>The full text:</strong> council resolutions and the documents they authorize are generally public records under Ohio law. Residents can request the resolution and the term sheet from the city.</li>
-</ul>
-<img loading="lazy" src="img/6-timeline.png" alt="Timeline of decided and pending steps">
-<p>For comparison, Ashville's 2026 agreement with EdgeConneX tied payments to milestones such as state permits, building permits, occupancy and annexation.</p>
-<p class="src">Sources: The Reporting Project; Newark Advocate; Civic IQ; City of New Albany.</p>
-
-</section>
-<section id="arguments">
-<div class="opener" style="background:#9a4a12"><div class="pn">Part 2</div><div class="pt">The arguments and the money</div><p class="pb">What each side says, and answers about the ballot and the $51 million.</p><div class="inpart">In this part</div><ol class="ptoc"><li><span>2.1</span>The case each side makes</li><li><span>2.2</span>Questions and answers: the ballot</li><li><span>2.3</span>Questions and answers: the money</li></ol></div>
-
-<h2 class="sec" id="s2-1"><span class="num" style="background:#9a4a12">2.1</span><span>The case each side makes</span></h2>
-<p>Each side is summarized as its supporters have put it in public reporting. Listing an argument here does not mean it has been verified.</p>
-<h4>Supporters of the ban (residents who petitioned, and organizers working with the statewide group Conserve Ohio) argue:</h4>
-<ul>
-<li>Large data centers bring noise, bright lights at night, air pollution and heavy water and power demand, and could bring a power plant.</li>
-<li>They change the small-town character of Johnstown, and employ relatively few people once built.</li>
-<li>A charter amendment is a durable decision by voters, rather than one future councils can reverse.</li>
-<li>Residents raised concerns about property taxes, wildlife and environmental protections at council meetings.</li>
-</ul>
-<h4>Opponents of the ban (Mayor Tiffany Hollis, city council, City Manager Terry Emery) argue:</h4>
-<ul>
-<li>The ban would cost the city the $51M for roads, wastewater, safety services and schools, without stopping data centers in the area.</li>
-<li>EdgeConneX would build in a township instead, where the city has no say and receives no benefits.</li>
-<li>The city keeps zoning control and can negotiate conditions only if the ban fails; the mayor says the petition was driven by misinformation.</li>
-<li>The company would pay full property taxes with no abatement.</li>
-</ul>
-<p class="src">Sources: NBC4; ABC6.</p>
-
-<h2 class="sec" id="s2-2"><span class="num" style="background:#9a4a12">2.2</span><span>Questions and answers: the ballot</span></h2>
-<h4 class="q">What exactly am I voting on?</h4>
-<p>A citizen-initiated amendment to the city charter. It would add Section 10.07 to Article X of the charter, banning construction of data centers with a combined demand of more than 25 megawatts inside Johnstown city limits. The full text is in section 1.2.</p>
-<h4 class="q">Who put it on the ballot?</h4>
-<p>Residents, by petition. The Board of Elections verified 133 signatures; 123 were required.</p>
-<h4 class="q">Does a yes vote stop the Cologix data center?</h4>
-<p>No. Cologix is already under construction and continues either way.</p>
-<h4 class="q">Does it affect data centers in New Albany or the townships?</h4>
-<p>No. It applies only inside Johnstown city limits.</p>
-<h4 class="q">What is EdgeConneX proposing?</h4>
-<p>A data center campus on about 300 acres on the city's southwest side, about 200 of them annexed from Monroe Township. No formal application has been filed; the company says it will file after the election if the ban fails.</p>
-<h4 class="q">When and where do I vote?</h4>
-<p>Election day is Tuesday, Jan. 5, 2027. Polls are open 6:30 a.m. to 7:30 p.m. at the Johnstown City Office, 599 S. Main St. Early in-person voting is at the Licking County Board of Elections, 20 S. Second St., Newark, 8 a.m. to 4:30 p.m. on Dec. 14–18, 21–24 and 28–31, 2026. For absentee ballots and your sample ballot, contact the Board of Elections or see VoteOhio.gov. (Source: City of Johnstown special election page.)</p>
-
-<h2 class="sec" id="s2-3"><span class="num" style="background:#9a4a12">2.3</span><span>Questions and answers: the money</span></h2>
-<h4 class="q">What is the $51 million?</h4>
-<p>One-time payments EdgeConneX has offered: $15M wastewater, $12M safety services/City Hall/parking, $10M roads, $6M schools, and smaller amounts for township fire, the Historical Society, police and street equipment, and home grants. The offer applies only if the ban fails.</p>
-<h4 class="q">Is $51 million a lot or a little for Johnstown?</h4>
-<p>A lot. The city collected about $3.2 million a year from its income tax as of 2023, its main revenue source. At that rate, $51M equals roughly 16 years of income tax collections. A 2023 proposal to raise the income tax would have added about $1.5M a year; voters rejected it.</p>
-<ul>
-<li><strong>For the schools:</strong> the $6M share compares with about $15.2M a year the Johnstown-Monroe School District collected in property taxes in fiscal 2023.</li>
-<li><strong>What it is not:</strong> the payments are one-time, not yearly. Most go to capital projects, such as wastewater and roads, that a city would otherwise fund with bonds, rate increases or new taxes.</li>
-<li><strong>Caveat:</strong> the city's current total budget was not found published online. The 2023 figures are the most recent found, and current collections are likely higher.</li>
-</ul>
-<img loading="lazy" src="img/3-the-51-million-offer.png" alt="Bar chart of the $51 million offer by line item, with the city's yearly income tax for scale">
-<h4 class="q">Is the $51 million guaranteed?</h4>
-<p>No. Council authorized a draft term sheet on Dec. 1, but the final agreement is negotiated after the vote. No payment schedule has been published, and the company can withdraw if it decides not to proceed.</p>
-<h4 class="q">Could the payments be spread over many years?</h4>
-<p>Nothing published prevents it. Payment timing and triggers have not been made public.</p>
-<h4 class="q">Could the deal described to voters change during negotiations? What could the city do about that?</h4>
-<p>Yes, it could change. The $51M is the city's opening position, not a guarantee. The city has tools to lock terms in, and some could be used before the vote.</p>
-<p><strong>Why the terms could change:</strong></p>
-<ul>
-<li><strong>It is a draft.</strong> Reporting calls it a preliminary agreement; the city manager said it did not itself approve development or annexation.</li>
-<li><strong>Key terms are missing.</strong> No payment schedule, timing or triggers have been published.</li>
-<li><strong>The company can leave.</strong> It can terminate if it decides not to proceed.</li>
-<li><strong>The city has shown its hand.</strong> The term sheet already commits the city to support annexation and zone the land for data centers, which weakens its leverage.</li>
-<li><strong>Terms do move.</strong> In Ashville, EdgeConneX's package grew from $35M to $102M during talks. Part of Ashville's money depended on an annexation that the council later rejected.</li>
-<li><strong>Outside risks.</strong> Conserve Ohio plans a statewide data center ban for the 2027 ballot. Power hookup delays or weaker tenant demand could also reshape the project.</li>
-</ul>
-<p><strong>What the city could do before the vote:</strong></p>
-<ol>
-<li>Publish the full term sheet and the Dec. 1 resolution.</li>
-<li>Pass a council resolution setting minimum terms (the $51M and its line items, no on-site power plant, no abatement) and stating it will not accept the annexation or rezoning without them.</li>
-</ol>
-<p><strong>What the city could do during negotiations, if the ban fails:</strong></p>
-<ol start="3">
-<li>Sign the final agreement before accepting the annexation or rezoning the land, the city's biggest leverage.</li>
-<li>Tie payments to early milestones (signing, annexation, permits) or hold them in escrow, rather than to occupancy years later.</li>
-<li>Require a parent-company guarantee, clawbacks if the project stalls, and penalties for breaking the power or abatement commitments.</li>
-<li>Record covenants so the terms bind any later owner of the site.</li>
-<li>Add a minimum annual payment, as New Albany requires of its data centers, so the city gets ongoing revenue, not only one-time money.</li>
-<li>Use independent counsel and allow a public review period before council votes on the final agreement.</li>
-</ol>
-<p class="note">This is a general summary, not legal advice; a municipal attorney can say how practical each step is.</p>
-<h4 class="q">How can I see the actual agreement?</h4>
-<p>Ask the city for the Dec. 1 resolution and the term sheet. Council records are generally public under Ohio law.</p>
-<p class="src">Sources: The Reporting Project; Newark Advocate; Ohio Auditor of State; Citizen Portal; Baxtel; Scioto Post; Tribune Chronicle; News 5 Cleveland.</p>
-
-</section>
-<section id="power-and-taxes">
-<div class="opener" style="background:#0b6b5e"><div class="pn">Part 3</div><div class="pt">Power plants and taxes</div><p class="pb">Who controls gas turbines, and how much property tax a data center would pay.</p><div class="inpart">In this part</div><ol class="ptoc"><li><span>3.1</span>Questions and answers: power plants</li><li><span>3.2</span>Questions and answers: taxes and home values</li></ol></div>
-
-<h2 class="sec" id="s3-1"><span class="num" style="background:#0b6b5e">3.1</span><span>Questions and answers: power plants</span></h2>
-<h4 class="q">When could the data center actually open?</h4>
-<p>If it relies on AEP grid power, as EdgeConneX says, probably not before about 2031. That depends on facts that are not yet public.</p>
-<ul>
-<li><strong>The grid needs a major upgrade first.</strong> AEP Ohio studied 36 data center sites totaling 13,022.7 MW that applied by Sept. 8, 2025. It concluded that none of that load can be reliably served until a new regional transmission project is complete, expected around late 2031. Some projects need a further upgrade, with 2033 as a planning estimate. The letter allows no partial service before then.</li>
-<li><strong>That project is approved.</strong> PJM, the regional grid operator, selected it in February 2026: more than 300 miles of new 765-kV lines and substation upgrades.</li>
-<li><strong>It is not known whether the Johnstown site was one of the 36.</strong> AEP's letter names no sites. A site that applied later would likely wait longer. One with an agreement signed before the tariff took effect could be on a different schedule.</li>
-<li><strong>Why it matters either way.</strong> Property taxes and any payments tied to operation would start later. A long wait for grid power is also when data centers elsewhere have turned to on-site gas generation. EdgeConneX says it will use only the grid, but that is not yet in a binding agreement.</li>
-</ul>
-<p class="src">Sources: AEP Ohio load study letter (Nov. 7, 2025); AEP (Feb. 16, 2026); New Project Media.</p>
-<h4 class="q">Will there be a gas power plant in Johnstown?</h4>
-<p>EdgeConneX says the site would use the grid, with no on-site plant. That is not yet in a binding agreement. The company does run on-site gas plants in New Albany and Ashville.</p>
-<h4 class="q">Can the city stop a power plant?</h4>
-<p>Not directly. Plants of 50 MW or more are approved by the state's Ohio Power Siting Board. Cities can intervene in those cases but cannot approve or deny them.</p>
-<h4 class="q">EdgeConneX says it will use grid power, not gas turbines. Could Johnstown hold it to that?</h4>
-<p>Partly, through the agreement it negotiates. City zoning cannot block a large power plant once the state approves it.</p>
-<ul>
-<li><strong>Zoning stops at 50 MW.</strong> State law defines any generating plant of 50 MW or more as a "major utility facility" approved by the Ohio Power Siting Board (ORC 4906.01). Once certified, no local government may require any approval, permit or condition for it (ORC 4906.13). Smaller plants remain subject to local law (ORC 4906.05). Data center plants are typically far larger; EdgeConneX's New Albany plants range from 120 to 450 MW.</li>
-<li><strong>The city's real tools.</strong> A written ban on on-site generation in the community benefits agreement, with clawbacks or penalties; conditions on accepting the roughly 200-acre annexation; and intervening in any state siting case, which gives a voice but not a veto.</li>
-<li><strong>Plants need not be on the same land.</strong> The 2025 energy law (HB 15) lets large customers combine behind-the-meter power sources across separate sites without strict proximity limits. A plant just outside city limits could still serve the campus, so a ban limited to the property would leave that open.</li>
-<li><strong>Backup generators are separate.</strong> Data centers normally keep emergency generators, permitted by Ohio EPA. A "no turbines" promise usually does not cover them, so the agreement should say what is allowed.</li>
-<li><strong>The promise should follow the land.</strong> The agreement would need to bind any later owner of the site.</li>
-</ul>
-<h4 class="q">If the state approves a gas plant, what could Johnstown do to stop EdgeConneX from adding one later?</h4>
-<p>Very little through zoning or permits. Once the Ohio Power Siting Board issues a certificate, no local government may require any approval, permit or condition for the plant. The city's protection has to come from a contract signed in advance, plus its role in the state's review.</p>
-<div class="scroll"><table>
-<thead><tr><th style="width: 30%">When</th><th>What Johnstown can do</th></tr></thead>
-<tbody>
-<tr><td>Before the deal is signed</td><td>Binding no-plant clause, recorded covenants, approvals held until signing</td></tr>
-<tr><td>After state approval</td><td>Sue for breach if the contract allows; take part in or appeal the state case</td></tr>
-<tr><td>With no contract</td><td>Little beyond taking part in the state process</td></tr>
-</tbody>
-</table></div>
-<p>A state certificate does not erase the company's contract obligations. Whether a court would stop a state-approved plant, or only award money, is uncertain, so remedies should be strong enough to deter a breach. The plant's Ohio EPA air permit goes through public comment, and EPA decisions can generally be appealed to the Environmental Review Appeals Commission. The override of local control comes from state law, which only the legislature or a statewide ballot measure can change.</p>
-<h4 class="q">Why are on-site gas power plants for data centers controversial?</h4>
-<p>They put a power plant next to the neighbors, and the state, not the local community, decides on them. Supporters say they protect other customers' electric bills and the grid.</p>
-<img loading="lazy" src="img/7-gas-plants.png" alt="Bar chart of the seven gas plants near New Albany by megawatts and approval status">
-<p><strong>Concerns raised by residents and advocacy groups:</strong></p>
-<ul>
-<li><strong>Air pollution and health.</strong> The plants run around the clock. The main pollutants of concern are nitrogen oxides and fine particles, which can harm health starting before birth; children are especially vulnerable.</li>
-<li><strong>They add up in one area.</strong> Seven gas plants approved or proposed in the New Albany business park total 1,936 MW. The Ohio EPA paused its air-permit review of one of them while waiting for revised air modeling.</li>
-<li><strong>More pollution than grid power.</strong> NRDC argues on-site gas pollutes more than powering a data center fully from the grid. Earthjustice reports that more than half of disclosed on-site gas capacity uses less efficient, more polluting technology.</li>
-<li><strong>Less oversight and local say.</strong> Critics say these projects can bypass planning steps that apply to other large plants. In Ohio, the state approves them and cities have no veto.</li>
-<li><strong>Decades of operation.</strong> Gas plants typically run 25 to 30 years.</li>
-<li><strong>Neighbors and farmland.</strong> Residents near the New Albany plants have objected to industrial plants next to family farms, along with noise and visual impact.</li>
-</ul>
-<p><strong>The case made by supporters:</strong></p>
-<ul>
-<li><strong>Protecting other customers' bills.</strong> HB 15's sponsor said the focus on on-site generation was so new industry does not add strain to the existing grid. Ohio's utility regulator lists the expansion under ratepayer protection.</li>
-<li><strong>Speed and reliability.</strong> The regional grid has a long backlog of plants waiting to connect; on-site power avoids that wait.</li>
-<li><strong>Local tax revenue.</strong> Backers of EdgeConneX's New Albany plant say it would bring large new revenue to Johnstown-Monroe Schools.</li>
-</ul>
-<p>Why it matters for Johnstown either way: several New Albany plants already sit along Clover Valley Road in the Johnstown-Monroe school district, so air quality is a regional issue regardless of the vote. A ban would not prevent a plant in the township, and a failed ban would not by itself rule one out. That is why a binding no-plant clause in any final agreement matters.</p>
-<p class="note">This is a general summary, not legal advice; a municipal attorney can say how enforceable a no-plant clause would be.</p>
-
-<h2 class="sec" id="s3-2"><span class="num" style="background:#0b6b5e">3.2</span><span>Questions and answers: taxes and home values</span></h2>
-<h4 class="q">Will the data center get a tax break?</h4>
-<p>The company says it won't seek a property-tax abatement and will pay full property taxes. That commitment is not yet in a binding agreement.</p>
-<h4 class="q">Ohio doesn't tax business equipment. Will the property taxes still be significant?</h4>
-<p>Probably meaningful for the schools, but far smaller than the project's total cost suggests. No estimate for this project has been published.</p>
-<img loading="lazy" src="img/4-taxable-value.png" alt="Bar showing land and building (taxed, about 27%) versus servers and IT equipment (not taxed, about 73%)">
-<ul>
-<li><strong>Most of a data center's value is in the servers, and they are not taxed.</strong> Ohio does not tax business tangible personal property, which covers essentially all data center equipment. Servers made up about 63% of all data center spending in 2024. A U.S. Chamber of Commerce example puts IT equipment at 72.9% of a typical data center's initial cost, the building at 20.9% and land at 6.2%. Only the land and building part is subject to property tax.</li>
-<li><strong>The buildings are still large.</strong> In New Albany, one hyperscaler's land purchase raised enough property tax to help a school district put off a new levy, according to the city's economic development director.</li>
-<li><strong>Most goes to the schools, not the city.</strong> In Ohio the school district typically receives the largest share of property tax. Johnstown-Monroe is at the state's 20-mill floor and gains revenue as new property is added. Ohio's school funding formula can also reduce state aid as local property wealth rises, so the district treasurer is the best source for the net effect.</li>
-<li><strong>The city's share is small.</strong> Johnstown's budget relies mainly on income tax, and data centers employ relatively few people once built.</li>
-<li><strong>A separate state break may apply.</strong> Ohio can exempt data center equipment from sales tax (ORC 122.175). Whether EdgeConneX would seek this has not been reported; it would not affect local property tax.</li>
-</ul>
-<p>Ask the city or the Licking County Auditor for an estimate of the project's annual property tax and how it would be split among the schools, county, township and city.</p>
-<p class="src">Sources: Ohio Revised Code ch. 4906 and 122.175; Bricker Graydon; Ohio Capital Journal; Spectrum News; S&amp;P Global; NRDC; Earthjustice; Greenpeace; NBC4; PUCO; Construction Review Online; The Ground Rules; Farm and Dairy; Good Jobs First; IoT Analytics; U.S. Chamber of Commerce; Axios; Ohio Auditor of State.</p>
-<h4 class="q">Will a data center lower home values nearby?</h4>
-<p>For most Johnstown homes, probably not by much. For homes within about a mile, research points to a drop of several percent, but studies disagree.</p>
-<ul>
-<li><strong>Prices here have risen sharply anyway.</strong> The median sale price in the Johnstown-Monroe school district rose from $270,000 in 2020 to $425,000 in 2025, along with prices across central Ohio.</li>
-<li><strong>One large study finds a local drop.</strong> A September 2026 UC Berkeley working paper using actual home sales found large data centers lower values within 3 miles by about 3% over five years, and about 7% within 1 mile. Declines were larger for hyperscale facilities and for the first large data center in an area, and for recent projects they appeared mostly when the project was announced.</li>
-<li><strong>Other studies find no effect.</strong> Studies in Northern Virginia (George Mason University) and Indiana (Integra Realty Resources) found no statistically significant drop. A Realtor.com analysis found values near new data centers moved in line with comparable neighborhoods.</li>
-<li><strong>Each home is different.</strong> Noise, view, distance, screening and truck routes matter most. If the ban fails, setbacks, noise limits and screening can be written into the final agreement. If EdgeConneX builds on the township land instead, the city would have no say over them.</li>
-</ul>
-<h4 class="q">Did Ohio homes lose $650 million because of data center noise?</h4>
-<p>That is the high end of a modeled estimate, not a measurement. Scioto Analysis, a Columbus research firm, applied airport-noise research (each added decibel lowers a home's value about 0.6%) to county auditor values, assuming data centers are 50 to 63 decibels at 500 feet based on sound studies from other states.</p>
-<ul>
-<li><strong>The range is wide.</strong> Estimated losses since 2013 run from $95 million to $650 million statewide. The middle estimate is about $180 million across 180,000 homes, roughly $1,000 each.</li>
-<li><strong>It may be low.</strong> The report notes that constant noise annoys people more than intermittent airport noise.</li>
-<li><strong>It may be high.</strong> It used no noise measurements from Ohio sites and no actual home sales, and it does not say who funded it.</li>
-</ul>
-<p class="src">Sources: Spectrum News; UC Berkeley Energy Institute (Schlauch and Greenhill, 2026); Bisnow; Moneywise (Realtor.com); Dayton Daily News (Scioto Analysis).</p>
-
-</section>
-<section id="bigger-picture">
-<div class="opener" style="background:#5a3e9e"><div class="pn">Part 4</div><div class="pt">The bigger picture</div><p class="pb">Other places a data center could go, Johnstown's growth plans, claims checked and open questions.</p><div class="inpart">In this part</div><ol class="ptoc"><li><span>4.1</span>Where else a data center could go</li><li><span>4.2</span>Johnstown's own plans for growth</li><li><span>4.3</span>Claims you may have seen, checked</li><li><span>4.4</span>Questions still open</li></ol></div>
-
-<h2 class="sec" id="s4-1"><span class="num" style="background:#5a3e9e">4.1</span><span>Where else a data center could go</span></h2>
-<h4 class="q">If the ban passes, will EdgeConneX build somewhere else nearby?</h4>
-<p>The city manager says it would build in the township instead. The company has not publicly confirmed a township plan. New Albany is an unlikely destination for new projects: the city says it is no longer approving annexation or zoning requests for data center development, and since April 2025 its approved rezonings have excluded data centers as a primary use. The business park grew through two partners: The New Albany Company, its master developer, assembles and sells land and seeks annexations, and the city council must accept and zone them. Without the city's approval, new land cannot become a data center site there. Data centers already zoned in the park are still being built.</p>
-<h4 class="q">If the ban passes, could Johnstown annex the township land anyway, so no one else can?</h4>
-<p>No. In Ohio, annexation is started by the landowners, not the city, and EdgeConneX owns the land.</p>
-<ul>
-<li><strong>Who owns it.</strong> EdgeConneX owns 99 acres inside Johnstown and has acquired about 200 more acres around them, city officials said.</li>
-<li><strong>How annexation works.</strong> The expedited routes require every property owner to consent; the regular route requires a petition by at least 51% of owners. A city can start annexation on its own only for land it owns.</li>
-<li><strong>What the term sheet does.</strong> It commits Johnstown to support annexing the township land and to zone it for data centers. That means cooperating with a petition EdgeConneX would file, not annexing on the city's own.</li>
-<li><strong>New Albany.</strong> Its city limits reach Green Chapel Road, next to the site. EdgeConneX would have to petition and New Albany's council would have to accept. New Albany says it no longer approves annexation or zoning for data centers. That is a policy, not a law.</li>
-<li><strong>The township.</strong> If the land stays in Monroe Township, township zoning applies, not either city's. Whether that zoning would allow a large data center has not been published.</li>
-</ul>
-<p>If the ban passes, Johnstown could ask Monroe Township to review its zoning, pursue a joint planning agreement with the township, and intervene in any state power-plant case. None of these can stop a township project outright.</p>
-<h4 class="q">How did New Albany and The New Albany Company build the area's data center cluster, and could they do it again near Johnstown?</h4>
-<p>The company assembled and sold land; the city annexed it, zoned it and offered incentives. Nothing in state law stops a repeat, but New Albany's own policy currently does.</p>
-<ul>
-<li><strong>The company: land.</strong> The New Albany Company, founded by Leslie Wexner and Jack Kessler, is the business park's master developer. Its subsidiaries handled dozens of land sales to the area's 60-plus data centers, and it seeks annexations to expand the park.</li>
-<li><strong>The city: annexation, zoning and incentives.</strong> The city accepted large annexations from townships, such as 1,689 Jersey Township acres under a 50-year revenue-sharing agreement. It installed fiber to attract tech firms and grants partial property-tax abatements in exchange for minimum annual payments.</li>
-<li><strong>What stops a repeat.</strong> The Johnstown amendment does not bind New Albany. But New Albany's council policy excludes data centers from new annexation and zoning. A future council could reverse it.</li>
-<li><strong>Already-zoned land continues,</strong> including EdgeConneX's existing New Albany campus.</li>
-</ul>
-<h4 class="q">If the ban fails, could more data centers come later?</h4>
-<p>Yes. Future proposals would be decided by council through zoning, case by case.</p>
-<h4 class="q">How does the Johnstown offer compare with EdgeConneX's deal in Ashville, Ohio?</h4>
-<p>Ashville was offered about twice as much money, but its deal included an on-site gas plant, an exception to the village's data center moratorium, and extra money tied to a tax break. Johnstown's offer is smaller, comes with a promise of grid power and no abatement, and has not yet been negotiated into a final agreement.</p>
-<div class="scroll"><table>
-<thead><tr><th style="width: 22%"></th><th>Johnstown</th><th>Ashville (Pickaway County)</th></tr></thead>
-<tbody>
-<tr><td><strong>Money offered</strong></td><td>$51M one-time</td><td>Up to $102M, plus up to $74M more under conditions</td></tr>
-<tr><td><strong>Tied to a tax break?</strong></td><td>No; company says no abatement</td><td>The extra $74M required annexing about 486 acres and approving a tax abatement agreement</td></tr>
-<tr><td><strong>Power</strong></td><td>Grid; company says no on-site plant</td><td>800 MW on-site gas plant</td></tr>
-<tr><td><strong>Site</strong></td><td>About 300 acres, about 200 to be annexed</td><td>About 195 acres</td></tr>
-<tr><td><strong>Payment triggers</strong></td><td>None published</td><td>Milestones such as state permits, building permits, occupancy and annexation</td></tr>
-<tr><td><strong>How it reached voters</strong></td><td>Vote on a ban before any final agreement</td><td>Council approved the deal as an emergency in April; an Ohio Supreme Court ruling put the residents' referendum on the ballot</td></tr>
-<tr><td><strong>Status</strong></td><td>Draft term sheet authorized Dec. 1</td><td>Voters rejected the agreement 82% to 18% on Nov. 3; the state approved the gas plant on Nov. 19 over local opposition</td></tr>
-</tbody>
-</table></div>
-
-<h2 class="sec" id="s4-2"><span class="num" style="background:#5a3e9e">4.2</span><span>Johnstown's own plans for growth</span></h2>
-<p>Judged by the city's 2021 design standards, a data center fits poorly. Those standards describe the 2020 Comprehensive Plan's vision as "urban, mixed-use, walkable, neighborhood-friendly" and never mention data centers. Whether the city's direction has changed since Intel is an open question.</p>
-<p>The city's <em>Design Review Districts and Standards</em> (2021) create three overlay districts: a Historic Village Center, a Corridor along US 62, and Urban Neighborhoods. All three call for low-rise, pedestrian-oriented buildings with shops, sidewalks and street trees.</p>
-<div class="scroll"><table>
-<thead><tr><th>Corridor District standard</th><th>Requirement</th><th>Typical data center</th></tr></thead>
-<tbody>
-<tr><td>Building width</td><td>100 ft max</td><td>Often several hundred feet</td></tr>
-<tr><td>Building depth</td><td>75 ft max</td><td>Much larger</td></tr>
-<tr><td>Ground-floor windows, front facade</td><td>70% min</td><td>Mostly solid walls</td></tr>
-<tr><td>Blank wall, front facade</td><td>10% max</td><td>Mostly blank</td></tr>
-<tr><td>Exterior materials</td><td>At least 50% brick or limestone</td><td>Usually precast concrete or metal panels</td></tr>
-<tr><td>Intended uses</td><td>Ground-floor commercial or service</td><td>One secure facility</td></tr>
-</tbody>
-</table></div>
-<img loading="lazy" src="img/8-overlay-districts.png" alt="Johnstown Design Review Overlay Districts map, 2021">
-<p class="src" style="margin-top: -10px">Design Review Overlay Districts, 2021. Blue is the Corridor District along US 62; the EdgeConneX site lies west of Clover Valley Road (left edge of the map), south of US 62.</p>
-<ul>
-<li><strong>Annexed land.</strong> The standards state Council's intent to apply them to annexed areas not yet on the map or in the Comprehensive Plan. Where an overlay and base zoning conflict, the more restrictive rule controls. Applied to the 200 township acres, these standards could not be met by a data center. The term sheet instead commits the city to zone that land for data centers.</li>
-<li><strong>Caveats.</strong> Many pages are marked "DRAFT" and the adoption date is blank. The document predates the Intel announcement, the Johnstown Gateway planned district, the Cologix campus and the city's large-tract planned development district. "Intent" signals policy, not a binding rule.</li>
-</ul>
-
-<h2 class="sec" id="s4-3"><span class="num" style="background:#5a3e9e">4.3</span><span>Claims you may have seen, checked</span></h2>
-<div class="scroll"><table>
-<thead><tr><th style="width: 30%">Claim</th><th>What the record shows</th><th style="width: 17%">Rating</th></tr></thead>
-<tbody>
-<tr><td>"Ohio homes have lost $650 million in value from data center noise."</td><td>The high end of a modeled range ($95 million to $650 million since 2013) from Scioto Analysis, based on airport-noise research and assumed noise levels, not measured Ohio noise or sales. The middle estimate averages about $1,000 per affected home.</td><td>Overstated: a high-end estimate</td></tr>
-<tr><td>"The ban only covers single buildings over 25 MW. They can build three or four smaller ones for 75&ndash;100 MW."</td><td>The amendment counts buildings on the same, contiguous, adjacent or &ldquo;otherwise aggregated&rdquo; parcels as one data center, and the 25 MW limit applies to their aggregate demand. Buildings erected over time &ldquo;for a common purpose&rdquo; count as one construction. Separate, unrelated projects on parcels that don&rsquo;t touch are untested.</td><td>Not accurate</td></tr>
-<tr><td>"The ban will stop the Cologix data center."</td><td>Cologix is already under construction and continues either way.</td><td>Not accurate</td></tr>
-<tr><td>"EdgeConneX will build a gas power plant in Johnstown."</td><td>The company says it will use the grid, with no on-site plant. That is not yet binding. It does run on-site gas plants in New Albany and Ashville.</td><td>Unconfirmed: ask for it in writing</td></tr>
-<tr><td>"If Johnstown says no, New Albany will get the project."</td><td>New Albany says its rezonings since April 2025 exclude data centers as a primary use. The city manager's stated concern is the township.</td><td>Not supported</td></tr>
-<tr><td>"The $51 million is guaranteed."</td><td>Council authorized a draft term sheet on Dec. 1, but the final agreement is negotiated after the vote. No payment schedule is published, and the company can withdraw.</td><td>Not accurate</td></tr>
-<tr><td>"Only 123 people want this ban."</td><td>123 was the number of signatures required. 133 were verified. The vote itself measures support.</td><td>Misleading</td></tr>
-<tr><td>"Johnstown could stop a power plant if it wanted to."</td><td>Plants of 50 MW or more are approved by the state. Cities can intervene but cannot approve or deny.</td><td>Not accurate</td></tr>
-<tr><td>"Ashville's vote stopped its data center."</td><td>Voters rejected the village's agreement 82% to 18%. The state approved the gas plant on Nov. 19. The data center's current status is unclear.</td><td>Partly accurate</td></tr>
-<tr><td>"The data center won't get a tax break."</td><td>The company says it won't seek an abatement. That is not yet binding.</td><td>Accurate as a stated commitment</td></tr>
-</tbody>
-</table></div>
-
-<h2 class="sec" id="s4-4"><span class="num" style="background:#5a3e9e">4.4</span><span>Questions still open</span></h2>
-<p>These facts were not found in any published source. Voters may want to ask city council, the city manager or EdgeConneX directly.</p>
-<ol>
-<li>How many megawatts would the EdgeConneX campus use?</li>
-<li>Is the Dec. 1 term sheet signed, and is any part of it labeled binding?</li>
-<li>Does it set payment dates or milestones for the $51M, such as signing, permits, construction or occupancy?</li>
-<li>Must the final agreement keep the $51M total and each line item?</li>
-<li>Is the company's commitment to grid power, with no on-site power plant, written into it, and how would it be enforced?</li>
-<li>What would the project pay in property tax each year, and how much goes to the city versus the schools and county?</li>
-<li>Does Monroe Township's zoning allow a data center on the land outside the city, and has EdgeConneX said it would build there?</li>
-<li>Does the $15M for wastewater mainly add capacity the data center itself needs?</li>
-<li>How many permanent jobs would the campus have?</li>
-</ol>
-
-</section>
-<section id="take-action">
-<div class="opener" style="background:#8a2b4c"><div class="pn">Part 5</div><div class="pt">What you can do</div><p class="pb">How to vote, take part in council meetings, ask useful questions, reach officials and get records. Sources follow.</p><div class="inpart">In this part</div><ol class="ptoc"><li><span>5.1</span>Vote</li><li><span>5.2</span>Go to a council meeting, or watch one</li><li><span>5.3</span>Questions worth asking</li><li><span>5.4</span>Contact your officials</li><li><span>5.5</span>Get the documents, and share carefully</li></ol></div>
-
-<h2 class="sec" id="s5-1"><span class="num" style="background:#8a2b4c">5.1</span><span>Vote</span></h2>
-<p>Voting is the one action that decides the question. Whatever you conclude, the result is set by the people who turn out.</p>
-<ul>
-<li><strong>Election day:</strong> Tuesday, Jan. 5, 2027, 6:30 a.m. to 7:30 p.m., at the Johnstown City Office, 599 S. Main St.</li>
-<li><strong>Vote early in person:</strong> Licking County Board of Elections, 20 S. Second St., Newark, 8 a.m. to 4:30 p.m. on Dec. 14–18, 21–24 and 28–31.</li>
-<li><strong>Before you go:</strong> check your registration, the ID you'll need and how to request an absentee ballot with the Licking County Board of Elections (boe.ohio.gov/licking) or at VoteOhio.gov. Rules and deadlines come from those offices, not from this guide.</li>
-<li><strong>Read the ballot language</strong> ahead of time. The Board of Elections can show you a sample ballot.</li>
-</ul>
-
-<h2 class="sec" id="s5-2"><span class="num" style="background:#8a2b4c">5.2</span><span>Go to a council meeting, or watch one</span></h2>
-<p>City Council's regular meetings are on the first and third Tuesdays of the month at 6:30 p.m. in Council Chambers, 599 S. Main St. Meetings are open to the public, and recordings are posted on the city's YouTube channel.</p>
-<ul>
-<li><strong>Check the exact date first.</strong> Dates shift around holidays and elections. In December 2026 the city's calendar listed council meetings on Dec. 1 and Dec. 8. The first Tuesday in January falls on election day, Jan. 5. The current schedule and agendas are on the city's meeting portal, johnstownoh.portal.civicclerk.com, or from the Clerk of Council.</li>
-<li><strong>Other public meetings</strong> include the Finance Committee, the Planning Commission (second and fourth Tuesdays, 6:30 p.m.) and the Design Review Board. If the ban fails, the annexation, zoning and design questions for the EdgeConneX site would go through these bodies and council, usually with public hearings.</li>
-<li><strong>Read the agenda beforehand.</strong> It shows whether the data center, the community benefits agreement or annexation is on the night's business.</li>
-</ul>
-<h4>If you want to speak</h4>
-<ul>
-<li>Ask the Clerk of Council how public comment works: when it happens in the meeting, whether you sign up in advance, and the time limit. Many councils allow about three minutes per speaker.</li>
-<li>Say your name and that you live in Johnstown, ask one or two specific questions, and ask when and how you'll get an answer. Questions answered on the record become part of the minutes others can read.</li>
-<li>If you can't attend, email your question to the clerk or council members and ask that it be answered at a meeting or in writing.</li>
-</ul>
-
-<h2 class="sec" id="s5-3"><span class="num" style="background:#8a2b4c">5.3</span><span>Questions worth asking</span></h2>
-<p>These questions are meant to fill the gaps listed under "Questions still open." Some are best put to the city and council, and some to the people who brought the petition. Asking them does not imply an answer.</p>
-<h4>About the EdgeConneX deal (to the city and council)</h4>
-<ul>
-<li>Will the $51 million be paid in a lump sum or over time? Will payments be tied to milestones, as in Ashville's agreement?</li>
-<li>What happens to unpaid amounts if EdgeConneX sells the site, scales back, or never builds?</li>
-<li>Will the agreement ban on-site gas generation, and what penalty applies if that changes?</li>
-<li>Will the city offer any property tax abatement for the site? If so, how much and for how long?</li>
-<li>What limits will apply to noise, lighting, water use and building height, and how will they be enforced?</li>
-<li>Will the draft agreement be released for public comment before council votes on it?</li>
-<li>Will the 2021 design standards apply to the site, and were they formally adopted?</li>
-</ul>
-<h4>About the ban (to its supporters, and to the city)</h4>
-<ul>
-<li>If the ban passes, how would the wastewater, road and safety projects in the $51 million offer be paid for?</li>
-<li>Does the 25 MW limit affect any business other than data centers, or any project already approved?</li>
-<li>If voters want to change the ban later, what would that take, and how long?</li>
-<li>If EdgeConneX builds in Monroe Township instead, what say would Johnstown residents have over power, water, traffic and noise?</li>
-</ul>
-<h4>About both outcomes</h4>
-<ul>
-<li>Has the city or EdgeConneX applied for any state approval for power generation at or near the site?</li>
-<li>What water and sewer capacity would the campus use, and who pays to expand it?</li>
-<li>When will the next public hearing on this site take place, under either outcome?</li>
-<li>Was the Johnstown site among the sites AEP Ohio studied in 2025, or does it have an earlier agreement with AEP? Which group of projects is it in?</li>
-<li>Has EdgeConneX signed an electric service agreement for this site, and what in-service date does it give?</li>
-<li>If grid power is not available until 2031 or later, will the company commit in writing not to use on-site generation in the meantime?</li>
-</ul>
-
-<h2 class="sec" id="s5-4"><span class="num" style="background:#8a2b4c">5.4</span><span>Contact your officials</span></h2>
-<p>Council members and the Clerk of Council are listed on the city's Mayor and Council page (johnstownohio.org/council-mayor). Email addresses there use the @johnstownohio.org domain.</p>
-<div class="scroll"><table>
-<thead><tr><th>Name</th><th>Role</th><th>Email</th></tr></thead>
-<tbody>
-<tr><td>Tiffany Hollis</td><td>Mayor</td><td>thollis@johnstownohio.org</td></tr>
-<tr><td>Ryan Green</td><td>Council president</td><td>rgreen@johnstownohio.org</td></tr>
-<tr><td>Donald Barnard</td><td>Acting president</td><td>dbarnard@johnstownohio.org</td></tr>
-<tr><td>Jeffrey Barr</td><td>Council member</td><td>jbarr@johnstownohio.org</td></tr>
-<tr><td>Kyle Cook</td><td>Council member</td><td>kcook@johnstownohio.org</td></tr>
-<tr><td>Matthew Huggins</td><td>Council member</td><td>mhuggins@johnstownohio.org</td></tr>
-<tr><td>Nicole Shook</td><td>Council member</td><td>nshook@johnstownohio.org</td></tr>
-<tr><td>Teresa Monroe</td><td>Clerk of Council</td><td>tmonroe@johnstownohio.org, (740) 967-3177 ext. 6</td></tr>
-</tbody>
-</table></div>
-<p>The city's general line is (740) 967-3177 and its general email is info@johnstownohio.org. Contacts are as listed by the city in December 2026; check the city's page for changes.</p>
-
-<h2 class="sec" id="s5-5"><span class="num" style="background:#8a2b4c">5.5</span><span>Get the documents, and share carefully</span></h2>
-<ul>
-<li><strong>Request public records.</strong> Ohio's Public Records Act (ORC 149.43) lets anyone ask for city records. Useful requests include the EdgeConneX term sheet or draft community benefits agreement, related correspondence, and any engineering studies of water, sewer or power for the site. Send requests to the Clerk of Council, describe the records as specifically as you can, and keep a copy of what you sent.</li>
-<li><strong>Read the minutes and watch the recordings</strong> rather than relying on someone's summary of a meeting.</li>
-<li><strong>Before you share a claim,</strong> look for its source. If a post gives a number or a quote with no source, ask for one, or check it against the sources at the end of this guide.</li>
-<li><strong>Share this guide</strong> with neighbors on either side. It's meant to give everyone the same facts to argue from.</li>
-</ul>
-
-<h2 class="back">Sources by publisher</h2>
-<p class="src">Main sources, by publisher. The full list with links follows.</p>
-<ul class="src" style="font-size: 13px; line-height: 1.45">
-<li>The Reporting Project (thereportingproject.org): EdgeConneX proposal and $51M (Dec. 2026); special election decision (Sept. 2026); New Albany gas plants</li>
-<li>ABC6/WSYX (abc6onyourside.com): early voting and ballot language (Dec. 2026)</li>
-<li>NBC4/WCMH (nbc4i.com): residents and city officials on the ban (Dec. 2026); New Albany gas plant hearing</li>
-<li>Newark Advocate: petition signatures (Sept. 2026); Johnstown income tax (2023); New Albany Company annexations</li>
-<li>City of New Albany (newalbanyohio.org): natural gas generation FAQ and data center policy</li>
-<li>Ohio Revised Code (codes.ohio.gov): chapter 4906 (power siting), 4906.13, 4906.05, 122.175; chapter 709 (annexation)</li>
-<li>Ohio Legislative Service Commission: annexation overview; Ohio Attorney General opinion 90-027</li>
-<li>Ohio Power Siting Board and PUCO: hearing notices and testimony</li>
-<li>Ohio Auditor of State: Johnstown-Monroe Local School District audit, FY2023</li>
-<li>Bricker Graydon: summary of HB 15</li>
-<li>Good Jobs First; IoT Analytics; U.S. Chamber of Commerce: data center taxation and costs</li>
-<li>The Ground Rules (thegroundrules.org), Farm and Dairy, Baxtel: New Albany and Ashville gas plants</li>
-<li>Scioto Post, Civic IQ, Ohio Capital Journal: Ashville agreement and referendum</li>
-<li>NRDC; Earthjustice; S&amp;P Global; Spectrum News; Axios; News 5 Cleveland; Columbus Dispatch</li>
-<li>City of Johnstown, <em>Design Review Districts and Standards</em> (2021)</li>
-<li>City of Johnstown (johnstownohio.org): Mayor and Council page (meeting schedule, members, contacts); January 5 Special Election page (voting details); public meeting calendar (johnstownoh.portal.civicclerk.com)</li>
-<li>Ohio Revised Code 149.43 (public records)</li>
-<li>AEP Ohio, Data Center Tariff load study results letter (Nov. 7, 2025); AEP, PJM selection of central Ohio 765-kV project (Feb. 16, 2026)</li>
-<li>Home values: Spectrum News (July 2026); Schlauch and Greenhill, "Data Centers Lower Nearby Housing Values," UC Berkeley Energy Institute (2026); Bisnow; Moneywise; Dayton Daily News</li>
-<li>Petition for Submission of Proposed Amendment to Charter, City of Johnstown (Ohio Form No. 6-B): full text of Section 10.07</li>
-</ul>
-<p class="note" style="margin-top: 18px">This guide is a general summary prepared for Johnstown voters. It is not legal advice and does not endorse a position. Prepared by Scott Dybiec. Information as of December 12, 2026. Online version with links: sdybiec.github.io/Johnstown</p>
-
-</section>
-<section id="print">
+<p><a href="basics.html">Read the basics</a> or pick a question below.</p><h2>Common questions</h2><div class="cards"><a href="arguments.html#q-what-exactly-am-i-voting-on"><strong>What exactly am I voting on?</strong><span>The amendment, in plain words</span></a><a href="basics.html#s1-2"><strong>Can they get around the 25 MW limit with several smaller buildings?</strong><span>The amendment’s full text and what it means</span></a><a href="arguments.html#q-does-a-yes-vote-stop-the-cologix-data-center"><strong>Does a yes vote stop the Cologix data center?</strong><span>What the ban does and doesn’t cover</span></a><a href="arguments.html#q-is-the-51-million-guaranteed"><strong>Is the $51 million guaranteed?</strong><span>What’s offered and what’s binding</span></a><a href="power-and-taxes.html#q-will-there-be-a-gas-power-plant-in-johnstown"><strong>Will there be a gas power plant in Johnstown?</strong><span>Who decides, and what the company says</span></a><a href="power-and-taxes.html#q-when-could-the-data-center-actually-open"><strong>When could the data center actually open?</strong><span>AEP’s timeline for grid power</span></a><a href="power-and-taxes.html#q-will-a-data-center-lower-home-values-nearby"><strong>Will a data center lower home values nearby?</strong><span>What the research shows</span></a><a href="bigger-picture.html#q-if-the-ban-passes-will-edgeconnex-build-somewhere-else-nearb"><strong>If the ban passes, will EdgeConneX build somewhere else nearby?</strong><span>The township, New Albany and annexation</span></a></div><h2>Read by topic</h2><div class="cards tiles"><a href="basics.html" style="--tc:#1f4e79"><strong>Part 1: The basics</strong><span>At a glance · The amendment's full text · What happens under each outcome · The EdgeConneX proposal</span></a><a href="arguments.html" style="--tc:#9a4a12"><strong>Part 2: The arguments and the money</strong><span>The case each side makes · Questions and answers: the ballot · Questions and answers: the money</span></a><a href="power-and-taxes.html" style="--tc:#0b6b5e"><strong>Part 3: Power plants and taxes</strong><span>Questions and answers: power plants · Questions and answers: taxes and home values</span></a><a href="bigger-picture.html" style="--tc:#5a3e9e"><strong>Part 4: The bigger picture</strong><span>Where else a data center could go · Johnstown's own plans for growth · Claims you may have seen, checked · Questions still open</span></a><a href="take-action.html" style="--tc:#8a2b4c"><strong>Part 5: What you can do</strong><span>Vote · Go to a council meeting, or watch one · Questions worth asking · Contact your officials</span></a><a href="claims.html" style="--tc:#555b66"><strong>Claims you may have seen, checked</strong><span>Common claims rated against the record</span></a><a href="sources.html" style="--tc:#555b66"><strong>Sources</strong><span>Every source, with links</span></a></div><section id="print">
 <h2 class="back">Print and share</h2>
 <p>Printable copies of this guide, free to print, post and hand out. Please share them unchanged.</p>
 <ul>
 <li><a href="downloads/johnstown-voter-flyer.pdf" download><strong>Flyer</strong></a> (PDF, one sheet printed on both sides, letter size). Print at actual size and flip on the long edge.</li>
 <li><a href="downloads/johnstown-voter-guide.pdf" download><strong>Full voter guide</strong></a> (PDF, 33 pages, with charts and source links).</li>
 </ul>
-</section>
-<section id="links">
-<h2>Source links</h2>
-<ul class="src">
-<li><a href="https://www.thereportingproject.org/edgeconnex-proposes-johnstown-data-center-and-51-million-in-community-benefits-but-not-if-voters-approve-ban/">EdgeConneX proposes Johnstown data center and $51 million in community benefits</a>, The Reporting Project</li>
-<li><a href="https://www.thereportingproject.org/johnstown-city-council-approves-special-election-to-decide-data-center-ban-election-slated-for-january-2027/">Johnstown City Council approves special election</a>, The Reporting Project</li>
-<li><a href="https://abc6onyourside.com/news/local/early-voting-begins-on-johnstown-data-center-ban-ahead-of-january-special-election-columbus-ohio-city-council-terry-emery-mayor-tiffany-hollis-edgeconnex">Early voting begins on Johnstown data center ban</a>, ABC6</li>
-<li><a href="https://www.yahoo.com/news/politics/articles/residents-set-decide-fate-data-230000683.html">Residents set to decide fate of data centers in western Licking County</a>, NBC4</li>
-<li><a href="https://www.yahoo.com/news/politics/articles/johnstown-organizers-want-vote-banning-100258880.html">Johnstown organizers want vote on banning large data centers</a>, Newark Advocate</li>
-<li><a href="https://news.yahoo.com/johnstown-voters-consider-income-tax-110556971.html">Johnstown voters consider income tax increase</a>, Newark Advocate (2023)</li>
-<li><a href="https://johnstownohio.org/special-election">January 5 Special Election</a>, City of Johnstown</li>
-<li><a href="https://www.boe.ohio.gov/licking/">Licking County Board of Elections</a></li>
-<li>Petition for Submission of Proposed Amendment to Charter, City of Johnstown (Ohio Form No. 6-B): full text of proposed Article X, Section 10.07</li>
-<li><a href="https://escholarship.org/uc/item/2z83c21b">Data Centers Lower Nearby Housing Values</a>, Schlauch and Greenhill, UC Berkeley Energy Institute (2026)</li>
-<li><a href="https://spectrumnews1.com/oh/columbus/news/2026/07/23/data-center-housing-market-impact">Data center housing market impact</a>, Spectrum News (July 2026)</li>
-<li><a href="https://www.daytondailynews.com/local/ohio-homes-have-lost-up-to-650m-in-property-value-due-to-data-center-noise/article_3e335d3e-1d90-52bb-97b3-6b38563faeac.html">Ohio homes have lost up to $650M in property value due to data center noise</a>, Dayton Daily News (Scioto Analysis)</li>
-<li><a href="https://www.bisnow.com/national/news/data-center-community-relations/data-centers-may-not-be-a-drag-on-nearby-home-prices-135084">Reports find data centers don't lower nearby home prices</a>, Bisnow</li>
-<li><a href="https://www.aepohio.com/lib/docs/ratesandtariffs/ohio/AEP-Ohio_DCT_Load_Study_Letter_25.11.7.pdf">Data Center Tariff load study results letter</a>, AEP Ohio (Nov. 7, 2025)</li>
-<li><a href="https://www.aep.com/news/stories/view/10757/">PJM selects central Ohio 765-kV transmission project</a>, AEP (Feb. 16, 2026)</li>
-<li><a href="https://johnstownohio.org/council-mayor">Mayor and Council</a>, City of Johnstown (meeting schedule, members and contacts)</li>
-<li><a href="https://johnstownoh.portal.civicclerk.com/">Public meeting calendar and agendas</a>, City of Johnstown</li>
-<li><a href="https://codes.ohio.gov/ohio-revised-code/section-149.43">Ohio Revised Code 149.43</a> (public records)</li>
-<li><a href="https://newalbanyohio.org/natural-gas-power">On-site natural gas generation FAQ</a>, City of New Albany</li>
-<li><a href="https://codes.ohio.gov/ohio-revised-code/chapter-4906">Ohio Revised Code chapter 4906</a> and <a href="https://codes.ohio.gov/orc/4906.13">section 4906.13</a></li>
-<li><a href="https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/annexation.pdf">Annexation in Ohio</a>, Ohio Legislative Service Commission</li>
-<li><a href="https://www.bricker.com/insights/publications/ohio-passes-expansive-law-to-promote-energy-generation-in-response-to-concerns-about-grid-reliability">Summary of HB 15</a>, Bricker Graydon</li>
-<li><a href="https://ohioauditor.gov/Auditsearch/Reports/2024/Johnstown-Monroe_LSD_2023_Licking_FINAL.pdf">Johnstown-Monroe Local School District audit, FY2023</a>, Ohio Auditor of State</li>
-<li><a href="https://goodjobsfirst.org/property-tax-breaks-for-data-centers-let-us-count-the-ways/">Property Tax Breaks for Data Centers</a>, Good Jobs First</li>
-<li><a href="https://iot-analytics.com/data-center-infrastructure-market/">Data center infrastructure market</a>, IoT Analytics</li>
-<li><a href="https://thegroundrules.org/plants/">The seven gas plants</a>, The Ground Rules</li>
-<li><a href="https://baxtel.com/news/ohio-regulators-approve-2-150mw-of-behind-the-meter-gas-for-data-centers">Ohio regulators approve behind-the-meter gas for data centers</a>, Baxtel</li>
-<li><a href="https://www.sciotopost.com/?p=445354">Ashville's proposed EdgeConneX payments</a>, Scioto Post</li>
-<li><a href="https://www.newsfromthestates.com/article/ohio-supreme-court-allows-ashville-referendum-against-data-center-project-move-forward">Ohio Supreme Court allows Ashville referendum</a>, Ohio Capital Journal</li>
-<li><a href="https://www.nrdc.org/bio/mckenna-beck/data-centers-power-grab-threatens-us-climate-progress">Data Centers' Power Grab</a>, NRDC; <a href="https://earthjustice.org/wp-content/uploads/2026/10/the-ai-gas-rush-risks-of-byop_exec-summary.pdf">The AI Gas Rush</a>, Earthjustice</li>
-<li><a href="https://www.news5cleveland.com/news/local-news/ohios-data-center-boom-really-started-in-new-albany-we-went-there-to-see-what-it-looks-like">Ohio's data center boom started in New Albany</a>, News 5 Cleveland</li>
-</ul>
-</section>
+</section></div>
+<p class="updated">Updated Dec. 13, 2026. Want everything on one page? <a href="full.html">Read the full guide on one page</a>.</p>
 </main>
+<script>
+(function(){
+  function openFromHash(){
+    var id = decodeURIComponent(location.hash.slice(1));
+    if(!id) return;
+    var el = document.getElementById(id);
+    if(el && el.tagName === 'DETAILS'){ el.open = true; el.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.copy');
+    if(b){
+      var url = location.origin + location.pathname + '#' + b.dataset.id;
+      var done = function(){ var t = b.textContent; b.textContent = 'Link copied'; setTimeout(function(){ b.textContent = t; }, 1800); };
+      try {
+        if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done, function(){ history.replaceState(null,'','#'+b.dataset.id); b.textContent = 'Copy the address bar'; }); }
+        else { history.replaceState(null,'','#'+b.dataset.id); b.textContent = 'Copy the address bar'; }
+      } catch(err){ history.replaceState(null,'','#'+b.dataset.id); }
+      return;
+    }
+    var t = e.target.closest('.toggle-all');
+    if(t){
+      var all = document.querySelectorAll('details.q');
+      var anyClosed = Array.prototype.some.call(all, function(d){ return !d.open; });
+      all.forEach(function(d){ d.open = anyClosed; });
+      t.textContent = anyClosed ? 'Close all answers' : 'Open all answers';
+    }
+  });
+})();
+</script>
 </body>
 </html>
