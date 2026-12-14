@@ -96,16 +96,41 @@ article.claim .said{font-weight:600;font-size:17px;margin:0 0 8px}
 .rating.ok{background:light-dark(#dcefdc,#1f3a22);color:light-dark(#1f5f2a,#bfe8c3)}
 @media(min-width:900px){nav .scroll{flex-wrap:wrap;white-space:normal}}
 .rowlink{display:inline-block;margin-top:6px;font-size:13px}
-@media print{nav,.bar,.copy,.toggle-all,.pn-nav{display:none}details.q{border:0}details.q .ans{display:block}}
+@media print{nav,.bar,.copy,.toggle-all,.pn-nav,aside.side{display:none}details.q{border:0}details.q .ans{display:block}}
+aside.side{display:none}
+.side-h{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+aside.side ul{list-style:none;margin:0;padding:0}
+aside.side li{margin:0}
+aside.side a{color:var(--ink);text-decoration:none}
+aside.side a.pg{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;font-weight:500;font-size:15px;min-height:40px}
+aside.side a.pg:hover{background:var(--soft)}
+aside.side a.pg[aria-current=page]{background:var(--soft);font-weight:700}
+aside.side .dot{flex:none;width:10px;height:10px;border-radius:3px}
+aside.side ol{list-style:none;margin:2px 0 8px;padding:0 0 0 18px;border-left:2px solid var(--line);margin-left:14px}
+aside.side ol a{display:grid;grid-template-columns:30px 1fr;padding:5px 8px;font-size:14px;line-height:1.35;color:var(--mute);border-radius:6px}
+aside.side ol a span{font-weight:600}
+aside.side ol a:hover{color:var(--ink);background:var(--soft)}
+aside.side ol a.on{color:var(--ink);font-weight:600;background:var(--soft)}
+aside.side a:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.side-foot{font-size:13.5px;line-height:1.7;margin:16px 0 0;padding:12px 10px 0;border-top:1px solid var(--line)}
+.side-foot a{color:var(--acc)!important;text-decoration:underline!important}
+@media(min-width:1000px){
+ nav.top{display:none}
+ .layout{display:grid;grid-template-columns:260px minmax(0,780px);gap:44px;max-width:1130px;margin:0 auto;padding:0 24px}
+ aside.side{display:block;position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto;padding:28px 0 24px}
+ .layout main{margin:0;padding:0 0 64px;max-width:780px}
+ .bar .in,.hero .in{max-width:1130px;padding-left:24px;padding-right:24px}
+ .hero .in{padding-left:328px}
+}
 </style></head>
 <body>
 <div class="bar"><div class="in"><a class="home" href="index.html">Johnstown data center voter guide</a><span class="when">Vote Tue., Jan. 5, 2027 · <a href="take-action.html#s5-1">how and where</a></span></div></div>
-<nav aria-label="Pages"><div class="scroll"><a href="index.html">Home</a><a href="basics.html">The basics</a><a href="arguments.html">Arguments and money</a><a href="power-and-taxes.html">Power plants and taxes</a><a href="bigger-picture.html">Bigger picture</a><a href="take-action.html">What you can do</a><a href="claims.html" aria-current="page">Claims checked</a><a href="sources.html">Sources</a></div></nav>
-<main>
+<nav class="top" aria-label="Pages"><div class="scroll"><a href="index.html">Home</a><a href="basics.html">The basics</a><a href="arguments.html">Arguments and money</a><a href="power-and-taxes.html">Power plants and taxes</a><a href="bigger-picture.html">Bigger picture</a><a href="take-action.html">What you can do</a><a href="claims.html" aria-current="page">Claims checked</a><a href="sources.html">Sources</a></div></nav>
+<div class="layout"><aside class="side" aria-label="Guide contents"><p class="side-h">In this guide</p><ul><li><a class="pg" href="index.html">Home</a></li><li><a class="pg" href="basics.html"><span class="dot" style="background:#1f4e79"></span>The basics</a></li><li><a class="pg" href="arguments.html"><span class="dot" style="background:#9a4a12"></span>Arguments and money</a></li><li><a class="pg" href="power-and-taxes.html"><span class="dot" style="background:#0b6b5e"></span>Power plants and taxes</a></li><li><a class="pg" href="bigger-picture.html"><span class="dot" style="background:#5a3e9e"></span>Bigger picture</a></li><li><a class="pg" href="take-action.html"><span class="dot" style="background:#8a2b4c"></span>What you can do</a></li><li><a class="pg" href="claims.html" aria-current="page">Claims checked</a></li><li><a class="pg" href="sources.html">Sources</a></li></ul><p class="side-foot"><a href="full.html">Full guide on one page</a><br><a href="downloads/johnstown-voter-guide.pdf">Guide PDF</a> · <a href="downloads/johnstown-voter-flyer.pdf">Flyer PDF</a></p></aside><main>
 
 <h1 style="font-size:clamp(30px,6vw,42px);margin:36px 0 8px">Claims you may have seen, checked</h1><p>Claims circulating on social media and around town, checked against the record. Ratings describe the claim as it is usually shared, not the people sharing it. The <a href="index.html">rest of the guide</a> has fuller answers.</p><article class="claim" id="c-ohio-homes-have-lost-650-million-in-value-from-dat"><p class="said">"Ohio homes have lost $650 million in value from data center noise."</p><p class="rating bad">Overstated: a high-end estimate</p><div class="rec">The high end of a modeled range ($95 million to $650 million since 2013) from Scioto Analysis, based on airport-noise research and assumed noise levels, not measured Ohio noise or sales. The middle estimate averages about $1,000 per affected home.</div><button type="button" class="copy" data-id="c-ohio-homes-have-lost-650-million-in-value-from-dat">Copy link to this claim</button></article><article class="claim" id="c-the-ban-only-covers-single-buildings-over-25-mw-th"><p class="said">"The ban only covers single buildings over 25 MW. They can build three or four smaller ones for 75–100 MW."</p><p class="rating bad">Not accurate</p><div class="rec">The amendment counts buildings on the same, contiguous, adjacent or “otherwise aggregated” parcels as one data center, and the 25 MW limit applies to their aggregate demand. Buildings erected over time “for a common purpose” count as one construction. Separate, unrelated projects on parcels that don’t touch are untested.</div><button type="button" class="copy" data-id="c-the-ban-only-covers-single-buildings-over-25-mw-th">Copy link to this claim</button></article><article class="claim" id="c-the-ban-will-stop-the-cologix-data-center"><p class="said">"The ban will stop the Cologix data center."</p><p class="rating bad">Not accurate</p><div class="rec">Cologix is already under construction and continues either way.</div><button type="button" class="copy" data-id="c-the-ban-will-stop-the-cologix-data-center">Copy link to this claim</button></article><article class="claim" id="c-edgeconnex-will-build-a-gas-power-plant-in-johnsto"><p class="said">"EdgeConneX will build a gas power plant in Johnstown."</p><p class="rating mid">Unconfirmed: ask for it in writing</p><div class="rec">The company says it will use the grid, with no on-site plant. That is not yet binding. It does run on-site gas plants in New Albany and Ashville.</div><button type="button" class="copy" data-id="c-edgeconnex-will-build-a-gas-power-plant-in-johnsto">Copy link to this claim</button></article><article class="claim" id="c-if-johnstown-says-no-new-albany-will-get-the-proje"><p class="said">"If Johnstown says no, New Albany will get the project."</p><p class="rating bad">Not supported</p><div class="rec">New Albany says its rezonings since April 2025 exclude data centers as a primary use. The city manager's stated concern is the township.</div><button type="button" class="copy" data-id="c-if-johnstown-says-no-new-albany-will-get-the-proje">Copy link to this claim</button></article><article class="claim" id="c-the-51-million-is-guaranteed"><p class="said">"The $51 million is guaranteed."</p><p class="rating bad">Not accurate</p><div class="rec">Council authorized a draft term sheet on Dec. 1, but the final agreement is negotiated after the vote. No payment schedule is published, and the company can withdraw.</div><button type="button" class="copy" data-id="c-the-51-million-is-guaranteed">Copy link to this claim</button></article><article class="claim" id="c-only-123-people-want-this-ban"><p class="said">"Only 123 people want this ban."</p><p class="rating bad">Misleading</p><div class="rec">123 was the number of signatures required. 133 were verified. The vote itself measures support.</div><button type="button" class="copy" data-id="c-only-123-people-want-this-ban">Copy link to this claim</button></article><article class="claim" id="c-johnstown-could-stop-a-power-plant-if-it-wanted-to"><p class="said">"Johnstown could stop a power plant if it wanted to."</p><p class="rating bad">Not accurate</p><div class="rec">Plants of 50 MW or more are approved by the state. Cities can intervene but cannot approve or deny.</div><button type="button" class="copy" data-id="c-johnstown-could-stop-a-power-plant-if-it-wanted-to">Copy link to this claim</button></article><article class="claim" id="c-ashville-s-vote-stopped-its-data-center"><p class="said">"Ashville's vote stopped its data center."</p><p class="rating mid">Partly accurate</p><div class="rec">Voters rejected the village's agreement 82% to 18%. The state approved the gas plant on Nov. 19. The data center's current status is unclear.</div><button type="button" class="copy" data-id="c-ashville-s-vote-stopped-its-data-center">Copy link to this claim</button></article><article class="claim" id="c-the-data-center-won-t-get-a-tax-break"><p class="said">"The data center won't get a tax break."</p><p class="rating ok">Accurate as a stated commitment</p><div class="rec">The company says it won't seek an abatement. That is not yet binding.</div><button type="button" class="copy" data-id="c-the-data-center-won-t-get-a-tax-break">Copy link to this claim</button></article>
 <p class="updated">Updated Dec. 13, 2026. Prepared by Scott Dybiec, a Johnstown resident. Nonpartisan; does not recommend a vote. Not legal advice.</p>
-</main>
+</main></div>
 <script>
 (function(){
   function openFromHash(){
@@ -116,6 +141,14 @@ article.claim .said{font-weight:600;font-size:17px;margin:0 0 8px}
   }
   window.addEventListener('hashchange', openFromHash);
   openFromHash();
+  var links = document.querySelectorAll('aside.side ol a[data-sec]');
+  if(links.length && 'IntersectionObserver' in window){
+    var map = {}; links.forEach(function(a){ map[a.dataset.sec] = a; });
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting){ links.forEach(function(a){ a.classList.remove('on'); }); var a = map[en.target.id]; if(a) a.classList.add('on'); } });
+    }, {rootMargin:'0px 0px -70% 0px'});
+    Object.keys(map).forEach(function(id){ var el = document.getElementById(id); if(el) io.observe(el); });
+  }
   document.addEventListener('click', function(e){
     var b = e.target.closest('.copy');
     if(b){
