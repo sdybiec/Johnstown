@@ -1,0 +1,533 @@
+[
+  {
+    "section": "Start here",
+    "title": "What does your vote actually change?",
+    "asset": "images/35-what-does-your-vote-actually-change.webp",
+    "original_filename": "Johnstown charter amendment voter guide.png",
+    "summary": "A YES vote adds a city charter limit on new data centers over 25 MW. A NO vote leaves the existing development process in place. Neither vote is itself a construction permit.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Start here",
+    "title": "The 276-acre footprint",
+    "asset": "images/38-the-276-acre-footprint.webp",
+    "original_filename": "The 300-acre footprint(1).png",
+    "summary": "The Dec. 1 term sheet describes about 276 acres across 22 parcels. The town and campus are conceptual illustrations, not actual parcel geography.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Start here",
+    "title": "How much electricity is 400 MW?",
+    "asset": "images/37-how-much-electricity-is-400-mw.webp",
+    "original_filename": "Johnstown’s 400 MW electricity guide.png",
+    "summary": "At continuous 400 MW, annual use would be about 3.5 billion kWh, roughly equivalent to 345,000 Ohio homes. The reported 415 MW agreement is not an actual consumption forecast. AEP’s large-load tariff charges for most reserved demand; it does not address local effects of a dedicated plant.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "AEP Ohio Schedule DCT (Dec. 2026 tariff book)",
+        "url": "https://www.aepohio.com/lib/docs/ratesandtariffs/Ohio/December_2026_Ohio_Power_Tariff_Book.pdf#page=116"
+      }
+    ]
+  },
+  {
+    "section": "Start here",
+    "title": "The $51 million question",
+    "asset": "images/54-the-51-million-question.webp",
+    "original_filename": "Johnstown Voter Guide: Property Taxes First.png",
+    "summary": "The $51M conditional, one-time payments span multiple recipients. They equal about 16 times the City’s $3.2M yearly income tax (2023–24), not 16 years of City revenue. City Hall, the water tower and Historical Society scenes are illustrative.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Start here",
+    "title": "Two kinds of jobs",
+    "asset": "images/53-two-kinds-of-jobs.webp",
+    "original_filename": "Johnstown jobs: construction and operations.png",
+    "summary": "Construction jobs are temporary; operating jobs are ongoing. Other EdgeConneX campuses: Ashville ~150 long-term positions (labor representatives’ estimate); Bastrop 60+ trade/engineering jobs (projected). No Johnstown job count has been given.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "Ashville council minutes, April 6 (labor representatives)",
+        "url": "https://www.supremecourt.ohio.gov/pdf_viewer/pdf_viewer.aspx?pdf=1006820.pdf&source=DL_Clerk&subdirectory=2026-0906%5CDocketItems#page=11"
+      },
+      {
+        "label": "Bastrop County tax abatement agreement, Attachment C",
+        "url": "https://www.bastropcounty.gov/upload/page/0107/docs/Edge%20ConnecX%20inc.-%20Tax%20Abatement%20Agreement-%20Blg.%201-4%20with%20Exhibits%2012%209%2024.pdf#page=43"
+      }
+    ]
+  },
+  {
+    "section": "Start here",
+    "title": "Who actually gets the taxes?",
+    "asset": "images/01-who-actually-gets-the-taxes.webp",
+    "original_filename": "Who_Actually_Gets_the_Taxes.png",
+    "summary": "Schools receive the largest share of a representative local property-tax dollar. Ordinary business servers are outside Ohio’s general personal-property tax base. The percentages reflect 2025 residential taxes only; a commercial district levy breakdown is needed for a data-center estimate.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Start here",
+    "title": "Where would the power come from?",
+    "asset": "images/49-where-would-the-power-come-from.webp",
+    "original_filename": "Johnstown voter guide: power paths and status.png",
+    "summary": "Service timing is not public. PJM/AEP’s April 7, 2026 presentation (slide 4, AEP-2026-OH009) lists a 415 MW Johnstown load request for June 1, 2030. The customer is not named, and the date is requested, not committed. HB 176 passed overnight Dec. 16–17 and was sent to the governor Dec. 21; action was still pending as of Dec. 27.",
+    "source_links": [
+      {
+        "label": "PJM/AEP April 7, 2026 — slide 4",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20260407/20260407-item-04---aep-supplemental-projects.pdf#page=4"
+      },
+      {
+        "label": "HB 176 enrolled, §§4941.02 and .05",
+        "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/06_EN/pdf/"
+      },
+      {
+        "label": "OPSB New Albany 3 docket (450 MW pending)",
+        "url": "https://opsb.ohio.gov/cases/26-361-el-bgn"
+      },
+      {
+        "label": "OPSB Ashville approval, Nov. 19 (800 MW)",
+        "url": "https://opsb.ohio.gov/news/fairfield-pickaway-county-generation-facilities-authorized"
+      }
+    ],
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Start here",
+    "title": "Living next door to a data center",
+    "asset": "images/51-living-next-door-to-a-data-center.webp",
+    "original_filename": "Data center guide with gas facility callouts.png",
+    "summary": "A site’s design, setbacks, traffic and power source influence compatibility with its neighbors. A gas plant would add combustion-related emissions, noise and gas infrastructure if built. The comparison is conceptual; no on-site plant is confirmed. HB 176 was pending as of Dec. 27.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "Ohio Legislature HB 176 status",
+        "url": "https://legislature.ohio.gov/legislation/136/hb176/status"
+      },
+      {
+        "label": "OPSB New Albany 3 docket",
+        "url": "https://opsb.ohio.gov/cases/26-361-el-bgn"
+      },
+      {
+        "label": "OPSB Ashville approval",
+        "url": "https://opsb.ohio.gov/news/fairfield-pickaway-county-generation-facilities-authorized"
+      }
+    ]
+  },
+  {
+    "section": "Start here",
+    "title": "The invisible line",
+    "asset": "images/45-the-invisible-line.webp",
+    "original_filename": "Aerial city boundary comparison infographic.png",
+    "summary": "A municipal boundary changes zoning, revenue and negotiating authority, not how close neighbors are to a facility. The examples are conceptual, not actual parcel boundaries.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Start here",
+    "title": "Who actually has the authority?",
+    "asset": "images/47-who-actually-has-the-authority.webp",
+    "original_filename": "Corrected local review boards infographic.png",
+    "summary": "Voters, council, local review boards, township/county, state regulators and utilities make different decisions. Local control is not unlimited.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Start here",
+    "title": "What we know. What is proposed. What we don’t know.",
+    "asset": "images/42-what-we-know-what-is-proposed-what-we-don-t-know.webp",
+    "original_filename": "Johnstown voter guide: facts, proposals, questions.png",
+    "summary": "The proposed campus covers about 276 acres across city and township; annexation is proposed. Separate documented facts, conditional proposals and unanswered questions.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Start here",
+    "title": "When does anything actually happen?",
+    "asset": "images/02-when-does-anything-actually-happen.webp",
+    "original_filename": "When_Does_Anything_Actually_Happen.png",
+    "summary": "AEP reported 5,642 MW contracted under its new tariff (4,842 MW in Central Ohio) with projected service by 2030; 12,219 MW were contracted before the tariff. Johnstown’s agreement group and confirmed service date are not public. The governor may sign, veto, veto parts of the bill or allow it to become law without signature. Jan. 8 is the statewide Ohio EPA draft air-modeling guidance comment deadline.",
+    "source_links": [
+      {
+        "label": "AEP Feb. 13 announcement",
+        "url": "https://www.aepohio.com/company/news/view?releaseID=10753"
+      },
+      {
+        "label": "Feb. 12 filing as reported by New Project Media",
+        "url": "https://newprojectmedia.com/policy-aep-ohio-touts-right-sized-load-as-data-center-pipeline-shrinks-further-under-new-tariff/"
+      },
+      {
+        "label": "Ohio Legislature HB 176 status",
+        "url": "https://legislature.ohio.gov/legislation/136/hb176/status"
+      },
+      {
+        "label": "Jan. 8 Ohio EPA statewide draft guidance comment notice",
+        "url": "https://ohioepa.commentinput.com/?id=x2Zs4QaNmi"
+      }
+    ],
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Start here",
+    "title": "The vote is not the end of the conversation",
+    "asset": "images/41-the-vote-is-not-the-end-of-the-conversation.webp",
+    "original_filename": "Beyond the Ballot, Public Work Continues.png",
+    "summary": "Council decisions, permit proceedings, agreement enforcement and operating monitoring may continue under either outcome. The entrance scene is an illustration.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "The ballot and the project",
+    "title": "One campus is under construction. Another is proposed.",
+    "asset": "images/24-one-campus-is-under-construction-another-is-proposed.webp",
+    "original_filename": "Johnstown’s data center vote guide.png",
+    "summary": "Cologix and EdgeConneX are distinct projects at different stages. The Dec. 1 term sheet describes a 276-acre EdgeConneX site. The vote does not erase existing approvals or work already underway. Project schedules and later-phase approvals may change.",
+    "revision_source": "Complete v0.4 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "The ballot and the project",
+    "title": "What does the 25 MW threshold mean?",
+    "asset": "images/21-what-does-the-25-mw-threshold-mean.webp",
+    "original_filename": "25 MW power demand comparison.png",
+    "summary": "The threshold addresses aggregate electrical demand, not acreage or building dimensions. The 12 + 14 MW example applies only when the parcels are aggregated as defined by the proposed amendment.",
+    "revision_source": "Complete v0.4 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "Ballot language summary",
+        "url": "https://ballotpedia.org/Johnstown%2C_Ohio%2C_Prohibit_Data_Centers_Exceeding_25_Megawatts_Initiative_%28January_2027%29"
+      }
+    ]
+  },
+  {
+    "section": "The ballot and the project",
+    "title": "What actually happens inside a data center?",
+    "asset": "images/23-what-actually-happens-inside-a-data-center.webp",
+    "original_filename": "Inside a modern data center.png",
+    "summary": "Computing, cooling, electricity distribution, networks and backup power are what make the cloud physical infrastructure."
+  },
+  {
+    "section": "The ballot and the project",
+    "title": "Why are data centers coming here?",
+    "asset": "images/13-why-are-data-centers-coming-here.webp",
+    "original_filename": "Why data centers are coming to Johnstown.png",
+    "summary": "Fiber, power infrastructure, large sites, the regional technology cluster and historical incentives shape siting interest."
+  },
+  {
+    "section": "The ballot and the project",
+    "title": "When does a promise become a commitment?",
+    "asset": "images/29-when-does-a-promise-become-a-commitment.webp",
+    "original_filename": "Term Sheet vs. Final Agreement.png",
+    "summary": "The preliminary term sheet is not equivalent to a final enforceable agreement with specific duties and payment triggers."
+  },
+  {
+    "section": "The ballot and the project",
+    "title": "What does annexation actually change?",
+    "asset": "images/16-what-does-annexation-actually-change.webp",
+    "original_filename": "How Annexation Changes City Boundaries.png",
+    "summary": "Annexation changes jurisdiction, zoning, revenue and service obligations; it does not move the land. Annexation is one condition of the proposed $51M package, not guaranteed by the vote. The boundary diagram is conceptual, not actual parcels.",
+    "revision_source": "Complete v0.4 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "Resolution 2026-46 / term summary",
+        "url": "https://gridwatchtheusa.com/docket/ohio/johnstown/on-the-agenda-johnstown-city-council-meeting-data-center-dec-1/"
+      }
+    ]
+  },
+  {
+    "section": "Money, jobs and public services",
+    "title": "The complete financial picture",
+    "asset": "images/50-the-complete-financial-picture.webp",
+    "original_filename": "Johnstown voter guide: The complete financial picture.png",
+    "summary": "Compare conditional one-time payments, recurring property and income taxes, utility charges, and ongoing obligations. The $51M is about 16 times the City’s yearly income tax, across multiple recipients. The school scene is an illustration, not a photograph. HB 176 was pending as of Dec. 27; if enacted, operators generally pay covered infrastructure costs. Actual obligations depend on the final law and agreements.",
+    "revision_source": "Complete v0.4 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "HB 176 enrolled",
+        "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/06_EN/pdf/"
+      },
+      {
+        "label": "Ohio Legislature HB 176 status",
+        "url": "https://legislature.ohio.gov/legislation/136/hb176/status"
+      }
+    ]
+  },
+  {
+    "section": "Money, jobs and public services",
+    "title": "Jobs and income taxes over time",
+    "asset": "images/81-jobs-and-income-taxes-over-time.webp",
+    "original_filename": "Johnstown_Jobs_and_Income_Tax_Over_Time.png",
+    "summary": "A hypothetical construction surge and steady operating payroll illustrate how gross city wage tax could change across the project lifecycle. The model counts only work performed inside city limits. All job counts, wages and phases are model assumptions, not a project forecast. The City also taxes resident income earned elsewhere, subject to applicable rules.",
+    "revision_source": "Complete v0.4 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "City Finance Department: income tax",
+        "url": "https://johnstownohio.org/finance"
+      }
+    ]
+  },
+  {
+    "section": "Money, jobs and public services",
+    "title": "What does this mean for our schools?",
+    "asset": "images/27-what-does-this-mean-for-our-schools.webp",
+    "original_filename": "Conceptual jurisdictional boundaries and data centers.png",
+    "summary": "The school district crosses city boundaries and reports approximately 54 square miles. The conditional $6M one-time payment is for district-identified building upgrades and stadium improvements; it is not recurring income. The jurisdiction diagram is conceptual, not real geography.",
+    "revision_source": "Complete v0.4 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "Johnstown-Monroe Local School District: Our District",
+        "url": "https://www.johnstown.k12.oh.us/Content.aspx?id=3342"
+      },
+      {
+        "label": "District FY 2024 audited financial statements",
+        "url": "https://www.auditor.state.oh.us/AuditSearch/Reports/2025/Johnstown-Monroe_LSD_2024_Licking_FINAL.pdf#page=32"
+      },
+      {
+        "label": "Resolution 2026-46 / term summary",
+        "url": "https://gridwatchtheusa.com/docket/ohio/johnstown/on-the-agenda-johnstown-city-council-meeting-data-center-dec-1/"
+      },
+      {
+        "label": "City special election page",
+        "url": "https://johnstownohio.org/special-election"
+      }
+    ]
+  },
+  {
+    "section": "Money, jobs and public services",
+    "title": "Who pays for infrastructure over time?",
+    "asset": "images/25-who-pays-for-infrastructure-over-time.webp",
+    "original_filename": "Johnstown Infrastructure Costs Over Time.png",
+    "summary": "Initial road and wastewater contributions are distinct from operation, maintenance and replacement costs. HB 176 was pending as of Dec. 27; project-specific obligations depend on final law and agreements.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "HB 176 enrolled, §9.93",
+        "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/06_EN/pdf/"
+      }
+    ]
+  },
+  {
+    "section": "Money, jobs and public services",
+    "title": "What does a data center mean for first responders?",
+    "asset": "images/17-what-does-a-data-center-mean-for-first-responders.webp",
+    "original_filename": "Johnstown Data Center Readiness Guide.png",
+    "summary": "Specialized facilities may call for training, coordination, equipment and ongoing resources."
+  },
+  {
+    "section": "Money, jobs and public services",
+    "title": "Is this deal like Ashville’s?",
+    "asset": "images/03-is-this-deal-like-ashville-s.webp",
+    "original_filename": "Is_This_Deal_Like_Ashvilles.png",
+    "summary": "The same developer offered different payment, tax and power arrangements. Johnstown would use best efforts to help obtain the state sales-tax exemption; no real-property abatements are proposed. Ashville voters rejected the term summary by 81.61% (certified: 1,504 No, 339 Yes).",
+    "revision_source": "Complete v0.4 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "Pickaway County official election-results portal",
+        "url": "https://app.enhancedvoting.com/results/public/pickaway-county-oh/GE2026_20261028170048"
+      },
+      {
+        "label": "Ballotpedia: certified referendum totals",
+        "url": "https://ballotpedia.org/Ashville%2C_Ohio%2C_Data_Center_EdgeConneX_Development_Term_Summary_Referendum_%28November_2026%29"
+      },
+      {
+        "label": "Reporting Project: term-sheet tax assistance",
+        "url": "https://www.thereportingproject.org/edgeconnex-proposes-johnstown-data-center-and-51-million-in-community-benefits-but-not-if-voters-approve-ban/"
+      }
+    ]
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "HB 176: What changes for Johnstown?",
+    "asset": "images/36-hb-176-what-changes-for-johnstown.webp",
+    "original_filename": "HB 176: State rules, local choices.png",
+    "summary": "The state bill establishes potential baseline requirements; project-specific local choices and exceptions still matter. HB 176 was pending as of Dec. 27. If enacted, new demand thresholds and energized-site exceptions could apply; effective date and project-specific applicability remain uncertain.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "HB 176 enrolled",
+        "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/06_EN/pdf/"
+      },
+      {
+        "label": "Ohio Legislature HB 176 status",
+        "url": "https://legislature.ohio.gov/legislation/136/hb176/status"
+      }
+    ]
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "Will my electricity bill go up?",
+    "asset": "images/31-will-my-electricity-bill-go-up.webp",
+    "original_filename": "Johnstown Voter Guide: Data Center Electricity Costs.png",
+    "summary": "Direct infrastructure costs and regional market prices are different mechanisms. The project-specific household bill effect is not known.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "Ohio Legislature HB 176 status",
+        "url": "https://legislature.ohio.gov/legislation/136/hb176/status"
+      },
+      {
+        "label": "AEP Ohio Schedule DCT",
+        "url": "https://www.aepohio.com/lib/docs/ratesandtariffs/Ohio/December_2026_Ohio_Power_Tariff_Book.pdf#page=116"
+      }
+    ]
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "What about water?",
+    "asset": "images/34-what-about-water.webp",
+    "original_filename": "Johnstown voter guide: water questions.png",
+    "summary": "The Dec. 1 term sheet commits to non-evaporative cooling (closed-loop water or air), not yet in a binding development agreement. Evaporative cooling is shown for comparison only. Final design, water demand and wastewater volume are unverified. The water-tower scene is an illustration, not a photograph.",
+    "revision_source": "Complete v0.4 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "Reporting Project: terms described at Dec. 1 council meeting",
+        "url": "https://www.thereportingproject.org/edgeconnex-proposes-johnstown-data-center-and-51-million-in-community-benefits-but-not-if-voters-approve-ban/"
+      },
+      {
+        "label": "Resolution 2026-46 / term summary",
+        "url": "https://gridwatchtheusa.com/docket/ohio/johnstown/on-the-agenda-johnstown-city-council-meeting-data-center-dec-1/"
+      }
+    ]
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "Where does the rain go?",
+    "asset": "images/19-where-does-the-rain-go.webp",
+    "original_filename": "Where rain goes: before and after development.png",
+    "summary": "Impervious surfaces can change runoff; stormwater design, downstream impacts and maintenance matter."
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "What would you hear from home?",
+    "asset": "images/20-what-would-you-hear-from-home.webp",
+    "original_filename": "What Would You Hear From Home?.png",
+    "summary": "Construction, cooling, backup testing and possible gas generation produce different sound patterns; measurements are essential."
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "Where do air emissions come from?",
+    "asset": "images/18-where-do-air-emissions-come-from.webp",
+    "original_filename": "Johnstown voter guide: air emission sources.png",
+    "summary": "Grid generation, backup engines and any dedicated gas plant are distinct sources. Emissions at a source are not exposure at a home."
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "Do the plants add up?",
+    "asset": "images/04-do-the-plants-add-up.webp",
+    "original_filename": "Do_the_Plants_Add_Up.png",
+    "summary": "Permitted and proposed maximum emissions from seven regional plants illustrate the importance of cumulative modeling. Jan. 8 is the statewide draft air-modeling guidance comment deadline. The totals represent permit and draft-based estimates, not measured emissions or exposure. Particle categories differ and some values are estimates.",
+    "revision_source": "exec-e4ceca72-e6a0-4f42-9d7a-4405439fda3a.png",
+    "source_links": [
+      {
+        "label": "Ohio EPA statewide comment notice",
+        "url": "https://ohioepa.commentinput.com/?id=x2Zs4QaNmi"
+      }
+    ]
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "What would a buffer actually do?",
+    "asset": "images/14-what-would-a-buffer-actually-do.webp",
+    "original_filename": "What a data center buffer does.png",
+    "summary": "Distance and screening can address some site impacts, but cannot alone solve all traffic, utility or air-quality concerns."
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "What happens to traffic and roads?",
+    "asset": "images/32-what-happens-to-traffic-and-roads.webp",
+    "original_filename": "Johnstown traffic and roads voter guide.png",
+    "summary": "Construction and operating traffic differ; existing regional growth adds pressure on the same roads."
+  },
+  {
+    "section": "Power, water and neighborhood impacts",
+    "title": "What about home values?",
+    "asset": "images/33-what-about-home-values.webp",
+    "original_filename": "Johnstown home values: what research shows.png",
+    "summary": "Studies relate to different facilities, geographies and time periods; none alone predicts a particular Johnstown home’s value."
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "Intel and data centers: two kinds of growth",
+    "asset": "images/39-intel-and-data-centers-two-kinds-of-growth.webp",
+    "original_filename": "EdgeConneX Local Effects Overview.png",
+    "summary": "The projects differ in jobs, jurisdiction, taxes, utilities and timing. PJM/AEP slide 4 lists a 415 MW Johnstown load request for June 1, 2030; the customer is unnamed and the date is requested, not committed. Ashville’s ~150 long-term jobs is a labor representatives’ estimate, not a Johnstown commitment.",
+    "revision_source": "Complete v0.4 PDF artwork, December 27, 2026",
+    "source_links": [
+      {
+        "label": "Ashville council minutes, April 6",
+        "url": "https://www.supremecourt.ohio.gov/pdf_viewer/pdf_viewer.aspx?pdf=1006820.pdf&source=DL_Clerk&subdirectory=2026-0906%5CDocketItems#page=11"
+      },
+      {
+        "label": "Ohio Legislature HB 176 status",
+        "url": "https://legislature.ohio.gov/legislation/136/hb176/status"
+      },
+      {
+        "label": "PJM/AEP April 7, 2026 presentation, slide 4",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20260407/20260407-item-04---aep-supplemental-projects.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "One piece of land, different possible futures",
+    "asset": "images/44-one-piece-of-land-different-possible-futures.webp",
+    "original_filename": "One piece of land, different possible futures(1).png",
+    "summary": "A campus, employment park, mixed-use district and open/agricultural land illustrate possible alternative uses, not predictions."
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "Johnstown in 2040",
+    "asset": "images/43-johnstown-in-2040.webp",
+    "original_filename": "Johnstown 2040 regional voter guide.png",
+    "summary": "A regional schematic separates selected existing or approved projects, proposals and possible future questions. The map is conceptual; dates are projections, not a forecast."
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "Could the city and township work together?",
+    "asset": "images/15-could-the-city-and-township-work-together.webp",
+    "original_filename": "Coordinating growth across city lines.png",
+    "summary": "Cross-boundary agreements may coordinate services, infrastructure costs and development, but are not confirmed for this site."
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "What happens at the end of useful life?",
+    "asset": "images/26-what-happens-at-the-end-of-useful-life.webp",
+    "original_filename": "Johnstown data center lifecycle guide.png",
+    "summary": "A campus may be upgraded, repurposed or decommissioned. Future liabilities and financial responsibility are relevant."
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "Brownfield or greenfield?",
+    "asset": "images/12-brownfield-or-greenfield.webp",
+    "original_filename": "Ohio land use: brownfield vs. greenfield.png",
+    "summary": "Previously developed industrial land may avoid some land conversion but can require remediation, infrastructure and liability review."
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "How much farmland is Ohio losing?",
+    "asset": "images/09-how-much-farmland-is-ohio-losing.webp",
+    "original_filename": "Central Ohio farmland loss infographic.png",
+    "summary": "Historical agricultural-land conversion includes all development types, not only data centers. The Johnstown term-sheet site is about 276 acres in total; that is not a measured estimate of converted farmland.",
+    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "What happens to the farms that remain?",
+    "asset": "images/10-what-happens-to-the-farms-that-remain.webp",
+    "original_filename": "Connected and fragmented Ohio farmland.png",
+    "summary": "Land fragmentation can affect field access, drainage and farm operations beyond the footprint of one property."
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "From factory to data center",
+    "asset": "images/07-from-factory-to-data-center.webp",
+    "original_filename": "Factory to data center: Ohio brownfield reuse.png",
+    "summary": "An Ohio brownfield example illustrates industrial reuse, while utility and cleanup conditions still matter. Imagery is representative, not site photography; full campus buildout is unverified."
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "From power plant to data center",
+    "asset": "images/06-from-power-plant-to-data-center.webp",
+    "original_filename": "From Power Plant to Data Center.png",
+    "summary": "A former industrial/power site offers another reuse example. Existing infrastructure is not proof of available capacity. Imagery is representative, not site photography; project completion is unverified."
+  },
+  {
+    "section": "Growth, land and the area’s future",
+    "title": "Could a brownfield meet data center requirements?",
+    "asset": "images/05-could-a-brownfield-meet-data-center-requirements.webp",
+    "original_filename": "Ohio Brownfield Data Center Screening Guide.png",
+    "summary": "A practical screening framework considers land, utility capacity, environmental responsibility and full development cost."
+  }
+]
