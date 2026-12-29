@@ -32,3 +32,7 @@
 .viewer .vhint{margin:0;padding:6px 12px;font-size:.78rem;opacity:.75;text-align:center}
 @media(max-width:700px){.viewer .vbar{flex-wrap:wrap}.viewer .vtitle{flex-basis:100%;white-space:normal;font-size:.95rem}.viewer .vorig{display:none}.viewer .vhint .k{display:none}}
 @media print{.viewer{display:none!important}}
+
+.vg-read{margin:0;padding:10px 18px 14px;font-size:.93rem;line-height:1.5}
+.vg-read a{font-weight:600}
+@media print{.vg-read{display:none}}
