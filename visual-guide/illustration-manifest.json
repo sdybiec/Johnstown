@@ -131,9 +131,9 @@
     "section": "Start here",
     "title": "What we know. What is proposed. What we don’t know.",
     "asset": "images/42-what-we-know-what-is-proposed-what-we-don-t-know.webp",
-    "original_filename": "Johnstown voter guide: facts, proposals, questions.png",
+    "original_filename": "11-what-we-know-what-is-proposed-what-we-dont-know.png",
     "summary": "The proposed campus covers about 276 acres across city and township; annexation is proposed. Separate documented facts, conditional proposals and unanswered questions.",
-    "revision_source": "Complete and Essential v0.3 PDF artwork, December 27, 2026"
+    "revision_source": "Updated artwork, December 31, 2026"
   },
   {
     "section": "Start here",
@@ -432,10 +432,11 @@
   },
   {
     "section": "Power, water and neighborhood impacts",
-    "title": "What about home values?",
+    "title": "Will a data center lower nearby home values?",
     "asset": "images/33-what-about-home-values.webp",
-    "original_filename": "Johnstown home values: what research shows.png",
-    "summary": "Studies relate to different facilities, geographies and time periods; none alone predicts a particular Johnstown home’s value."
+    "original_filename": "35-will-a-data-center-lower-nearby-home-values.png",
+    "summary": "Probably yes, for homes closest to a large campus. A 2026 UC Berkeley working paper found an average loss of about 7% within a mile. The risk follows the campus, in the city or the township. Rural evidence is less certain, and there is no Johnstown-specific estimate.",
+    "revision_source": "Updated artwork, December 31, 2026"
   },
   {
     "section": "Growth, land and the area’s future",
